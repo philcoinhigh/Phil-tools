@@ -3,6 +3,243 @@
  "wallet": "QjySo3L33gPqJsBcEjx4pchjkmtN9DoMeyQrx1W5TnA",
  "matches": [
   {
+   "day": "2026-11-29",
+   "match": "28Cc9sxoS9u7JQUtxTuL547SttJfJ9Rg2E5okEThtDxi",
+   "opened": "5fkdSj1M8YaxEbLUP6VNfcnVcLERLZohAQusBbjedqiSKsAVAYR3mWywP1TdLHC63Rkh7V9NF9MZSpzQYj3fdQsx",
+   "joined": "211eCBaNdWdLUuJCbz3Lyyg4UJK1Kkx2ceDUqzf2CAzuKSYWXVvhq1iYPVVnY5HLb48BEw5sCDsdEkBgaAiwcPHV",
+   "result": "b",
+   "how": "fifteen-rounds",
+   "history": [
+    [
+     8,
+     7
+    ],
+    [
+     5,
+     9
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     8,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "rounds": [
+    {
+     "round": 1,
+     "commits": [
+      "2kfEYBBXJL39vDgE9422L2WqxxRLMRSkauweL4RUu7CwT5bLiNkPBohBLHwcweuoSsTBbYuU6yuYnAcvGxfdsYtF",
+      "5qM9Tq9hT8MVHr8JjyguQndu24KxdBc761v9m2dnqLfktd55FmmPKcUtkCurk5fWb7VzRfHkh2MasggYxekGt4h4"
+     ],
+     "reveals": [
+      "4xuFXMBE9AUEx43Mk4CKJi47bFw9z1mEsj8BnpWU3XF96JPjWxdRnFgDT8mxjCPfr35DhFZkfXAcffVQexHiwXoZ",
+      "S9z29PRP74jmMZXEuGU7PuG6oRQJ9xJecjav3ADjdxEbbz4LY12LJr9Wqc8Eg9z1hQZeSbDeVKqTiMQYL2DMuuk"
+     ]
+    },
+    {
+     "round": 2,
+     "commits": [
+      "2qgpdYAZ7CHjs16qJrnWqNCfjaACQXvqtfzNA4wMAYBMRRQqnc4Pte61hfDGrDKsQAtPrJuULu6L3LoEWfNXxX8",
+      "25WjePonxCsEDtT3VqeRqUgkDT97pmZ9ZeT3k8LktQKq7mA72493TSCaaKy3pb2pde5XcQQgvXrnewtEtZeLA98V"
+     ],
+     "reveals": [
+      "SKrwE2YauaGS9X1pHauB1QhKmR4ciKWykJ9mXTkdtXF7guz4QxwzA6S821CwkCA4VMpbnjgMTDE2Pfko56JawEe",
+      "3mPimeCKFhSoDa1MtJTTYTBtAwupPAXkxM865UzoYmyty8NdwLzTAEWxGL87SsfrEgBBRrKtjg82MXfTLkzZ14fg"
+     ]
+    },
+    {
+     "round": 3,
+     "commits": [
+      "4WpTnfZk7P5MLH8bDWULHE9kz35jWvShQRoQ6eoyQqUYgoAU8pWuKS3ndMg2V83PoVFuvF6mnAY1VsRWVJDrjpvD",
+      "hEnxQqvwNmR8cpjigPB7z7LXxst3aaCyHJvdYK17RADrYeE6nQCMCUiZWtqizUgXWJFZdWHt4itieJetnmb7mGf"
+     ],
+     "reveals": [
+      "2GLSBLQGJfdMo2iE4LuPjQ7JygYFwBfBGKEdBU2fHmFwYQXAkcYB8U4ZDSzsDMy2c5fJ5QELTPC8fa9w4fmUswnw",
+      "53HHKCtguFaHSpxAfKkrC3HFHwRguGXkuBBFoiK1NKT8TUNMNHwQj5bHpH15bPS8iQjz4eMQcc3NzArM3LGhSvPG"
+     ]
+    },
+    {
+     "round": 4,
+     "commits": [
+      "38cvTykPZ3SLyhhDuFQk8HSt1sq4qzSWmV8jH2PjbMkZZ7GUzZKsrTpRVsv6fGk4LJbxowbD1cSdzyQZytkq9ZRu",
+      "4nhgYLEiqEtNxsbVW18RC2jdsCqj2hNa2b2tGqAhPYSuTMFRcxbD1u8ny6j6JmNpMDesPFwkG7Lep46pjzp6EuD"
+     ],
+     "reveals": [
+      "cTrRpsj75v51hBL4Jb9DqZocifwDgV6taM2YKvrTFrhWCgzdPEmJrEbNhitaAYuGX8WQk637tsNtYsKTnZi8iZP",
+      "5Tx2TWEcCE5DLATTvRzQBgZSbUbaULpycecGKQw8jdLNueB78BpxbyMTYq26bm82BwX6XumvyW5E5HjSanPj5qaG"
+     ]
+    },
+    {
+     "round": 5,
+     "commits": [
+      "22uaUoh5fj2LoKUkVunCcPbRcUPZ3gioq9uN4dLXuCJ8k6rmP4DTQwd9YCyxLWbS4YSHHLYS1RzSs7ZetWJsL6J6",
+      "5yKevswuLvxw6yotZXaujrphFcn6TH5Mbx13d6nZwpgTFojQeRqz9MkHjPBigAAkeFu3aH2aTHCWkN9138Hi6rPC"
+     ],
+     "reveals": [
+      "4FvQVofbo9NBGmQHHEWMuTrnFjm8ykghf4i6PSCqrWdbmzH47TsSFuHAApqrxSeMF6G9RitPBHsMo1b1RsLyHqT6",
+      "2e4s9as8qY5nCKJiRjK2wBePbCGj5YbFQy5xNaqhoKmvkriThKfnhgsceEBP9wkB9cz9Ayw5WKwpaDUUJJg4tmM3"
+     ]
+    },
+    {
+     "round": 6,
+     "commits": [
+      "4N5KvKvME7zY1SjNeL9tGs4Zb8YDKfd79WCL35MpzJyF3ZAdwSLA9mxLtDSmu7ScUd1PScYaXtzXQeMHueaweeyW",
+      "4hYLojiKcjVtvwUTcvjXScU8AauVkmpcVZ7fSBySh6k2J1C5pXKBE7C56BFLUuQK3T9TzoAxGQ5dJjyoCMzXaA3b"
+     ],
+     "reveals": [
+      "4ZmD88iyEfp6M1CmBmbPR7LfqXDHe7XQcVY6uH5qk1bpGoUzrFx2CjPGViGTWvmWororfDtmRso7o17RqDt64u1Q",
+      "35N7qVTT4JTvZXwNvS53yXAKAJWjLhVmNk3rZqmz4ZZgUHA2hW3dDR6VpQsQd92vecfS8DnZG3k6Msy5mZ6PrdHr"
+     ]
+    },
+    {
+     "round": 7,
+     "commits": [
+      "qdFMLpgYywyAwuPZMe8PUAm9EoWpvwfm3n7ehRtW7WapiQAatxYFbfge4npAAXMkyz7ycfHscH8NEqT42unhCPm",
+      "5wJyDjQskZjTD7ENoeSgkv9zjWqzfbmKarQ92vGDZT1QpexM6bSPvqTgNSbmf9YVsbcHHCZVytaDagbD7UHsaNJj"
+     ],
+     "reveals": [
+      "5c2ooXgt9whCRC5EsXzoCjhSrHCEtCtADo8qfzKw9NQu3hWvv7CGJLRPukRwjcB57JN5HffQ18tZKPGmRN3Dy6s4",
+      "5hn6geE4oBh4hShQSJVKfbHZE3N2Sv3aruwWgN2AVAZ5uiiFNoUDLEmxhFSbwEdPgZQiabyV5PEnQPVjUuehMd4E"
+     ]
+    },
+    {
+     "round": 8,
+     "commits": [
+      "2URZwYnsC1HZ1MJiVy7upUM6cyvrBTCgkWtPEzZ3MwadUzTyTbat6CYW13SQjmHmSCBzDW3stfHbmREvb6qaxBfN",
+      "3MBJT8pmKyRAjfEXmbqXLnrmN2ThkzSZ9q2bfsJn7aivu8ccDQYXaPsapgjko6nN7ceDZhfoN51AJeLkHc8JPvNr"
+     ],
+     "reveals": [
+      "5Tnby8qVSGwY4SSChmdNLc7niY3N26K9YFUAXpnRLFFDL9zjRc1ZZW5nwqJ5jWSJJWR4B2SoqwJVUQCAjeERg6BL",
+      "UW8NgT8aQHPU78b65d9KaqobE1HzKs2Z7pY8bWWsxbiHUDcjWnNeiEjEPKy5WAwtFnyHpW3oHHoAV5PXGKJU65i"
+     ]
+    },
+    {
+     "round": 9,
+     "commits": [
+      "5SWCDHPGPNMLGcc33kHmU6NoEdrfDyCUgT8AG7mdgkh9o9C8h8S1AkqjfVpgXPTyepaVsUFj8szxXjwZ1TzSbyhN",
+      "4m3pDDwVsKiYVDvccNqdDWq6TtUY4sfZUiZ6NY8svkwyDHdReNALYoFYEvXeUbT6vfdjdV3YZzNyp1261C1kjihv"
+     ],
+     "reveals": [
+      "5G1dWpqrmSUwN6vPAf156TBS5wyk5bjp8PZoGqWKb4xn8eQnAmLDGMUJ28PxVAoaUb4o9wv1ZrXyvaz57vS3rPnQ",
+      "3L9kdc8XyEz2dNzCQyYMyg7EhPiyRBETUcLjjhGFcLYkAc13ww228TKtfkew9bw9cA7nMd5bnc2Miusnsw6ng2L8"
+     ]
+    },
+    {
+     "round": 10,
+     "commits": [
+      "5NdsP1hcQVqfj8ThxYPMLYKxL9S33m6goiDKYsQ4pJNwqHThgzsfWhfHqyGJJRJX2fx9FwLpdZM8bB5S1CpzuptB",
+      "5JKAEqtWa9T15JY4A6SNme5A9kpa8o1vndUq3EGu86cjwcAKHiJW1wTv8GUKpFZgrdshxepdSdLQQx3WRKf6iyrT"
+     ],
+     "reveals": [
+      "2hmBViTmdx4ttnpp9HvbTo3bFtJ8Us5WhkTWZLxt58Vx83a8ujVWtoqeVqqyhuvKBFPx1QsjbGmPhKGKZXnARYpT",
+      "jBxwSJa2TFd2GLtphy2GTpz2kza5hemHCK7hmy3Aviftr2sEkio8cN9FuYpiCTdhkyPfo19fAXA1wHAeEzGiFBE"
+     ]
+    },
+    {
+     "round": 11,
+     "commits": [
+      "2Ev82Ukb16Za6qFstwtgsEFgCEwEsybpyNhC6f29J2qN6PgKnDV2sHGfs77twDUBkfjSjSmdB9NZHCHXwuRNjVrS",
+      "4NEzFDQhu3kZydrppadMXsxXELL8AL4tGUa3VXN5LFL55b45JsuoHUwqCz1HjAHiyyxy6V6frJv58z7F21S3FfB3"
+     ],
+     "reveals": [
+      "3G4p3qa1XnVPAZAh1tfEUWkBixZeHn8kwtEt6imfMytbfGACG6wqyD64AoH5Di5yvKEGvWtBm2AmqMhiR3as6Uhj",
+      "2EWQdZQz7oQj6S6FiQZD6UvgBVW9gqUKHJvoNg7Yy8XLPmnMjP6oaP9WYCMHYNPiMaprGK6VdCCjNfPSHnHU5fmf"
+     ]
+    },
+    {
+     "round": 12,
+     "commits": [
+      "4k3YtruhZRL8U18UrbAvEHv3izWvtw3mmcfWGaukWoNo6V7wCDwgFPmhqyFxVYryMCBpzjpYhLiD3BaVPBLLSbyV",
+      "4tnRUzEX4xdXzBKbS8S8g8BiwGh6WJCkFZXpDVFGJpBBmXAcVH5Gw3LU9r5UsuEE4s5ZniAthKXT84UMEyfeZUxs"
+     ],
+     "reveals": [
+      "GK4gzTxX8SFWCJg5fzjjwEBueMKTnDt9zrftAU2HBRn21obVLmmR8GjG1BoJUQgV5up7hEg3ajmzBdjsk4Nsaaj",
+      "UKqJrr1GUgx6Me612PgRKbuDnZ5GUpgDoWH6NnV6s12iExaw1YPTqFK78bV2GPL66KCiPJbYUhtcbfsDp9XHzDt"
+     ]
+    },
+    {
+     "round": 13,
+     "commits": [
+      "3vDrc8ut2VxURMiAAMbrai5XCS2aFyeoUTkBUNRhid4GhoyqJHq2rru853ED3eBY2KeDXXyN36JRgSX615g1SUus",
+      "3WaDMKQoKhg4ZNL3kjRs51wnjRh2MfMKS6gbZUytJCmWXhrqn1nY7Kq6v1R91Trvo91NnJ7fHnrqC9FK7YxAodEi"
+     ],
+     "reveals": [
+      "5ks3gx3MunraqL13qhHmFKWmTJDSdq5oWLjGH4NpQJ93scAJLXdZzGU47rWcVhCMdwPJLUN7dYRP7PPG2Lo7G1rp",
+      "2kDP9sEePTWRGjS7wQdD2keQfMB9CG9Z1zKbciuUSnEENqC4a8Uspe2xpbRuMrsCJuDGMgSnw5juYqhMqSgiDCZd"
+     ]
+    },
+    {
+     "round": 14,
+     "commits": [
+      "4Nxx2ewLDqRAPfToKGuSxocTcJLCidTSWjNCfx3ea6W9sSLMnWZfwcXvUMAXbdp6fhocLgxxvW1ZUmHhbDGRthCN",
+      "9rZzW8EMN6pyBuTmYvbYAYup1K9kVLoTGRjJjUTxq3Sw8ebcnjQx78dS33wE38bsKqRGeJYvGVmZzcxyc3XYSX5"
+     ],
+     "reveals": [
+      "2vvkE4wXgU1sr4BnWE3SFJoJcpq5jAvKvEu3bcccHunvZqLhjte6jWg6M5XFucYYVkfSY7XjKBACD4xvhiNpLeVq",
+      "26ytgExkycY3KXbV1YYxNuHbZ4YxFkoP15YuKAMtrkJwYpR68PN3GR4hZ9gSEU6yBrqa2k5qe3tacYpisNWeuyBL"
+     ]
+    },
+    {
+     "round": 15,
+     "commits": [
+      "51P5RiJYPorD3t91GDmviEXKRomKBMukJqZU9thh9LUjfXn3EYEx98DSsvwj84Jke7JUQJZX8Fo5PtMeB3y7LVUW",
+      "AzFP5HV4hxMfazsFDe9V5k8qB51HLF8oUxQEWbkGDK8g7mjycrmaCedDHY6wQaQ6TVbiqXVedboXjbNMnfPZWGr"
+     ],
+     "reveals": [
+      "5nyWsPwXG7aHPNyjkKLxjQQiLDmkDoJTQnqXcoUCCBosLpEQgKeR8NnSKqJKyZBjvCTmjNnQXNhAtdxN268gURXJ",
+      "2grve8MXfWcQRGPQCn3WvSqjnv2V9mDG3vmfJ1mNzCs6gYWBgW3WVMehj49Aya36g6Tqj3Q5w2782mx44eBQAUM"
+     ]
+    }
+   ]
+  },
+  {
    "day": "2026-11-28",
    "match": "CGf5jQQj6mwa9XmWTv7kp1uCSHcyGRmw7iSvEQWjs9Jq",
    "opened": "3i3uqqvUXHWiVEZf8JHQovQqoUjhtiWrncuhsbbobEYVpJe8uarUkYe4CVr6d9XkbrBcm7kEgqCih6SbU79bJ1Q7",
