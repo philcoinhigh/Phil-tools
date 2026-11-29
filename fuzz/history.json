@@ -134,5 +134,13 @@
   "total": 10527,
   "compared": 6288,
   "findings": 3
+ },
+ {
+  "day": "2026-11-29",
+  "commit": "e66a8fbf14",
+  "seed": 20261129,
+  "total": 10492,
+  "compared": 6267,
+  "findings": 3
  }
 ]

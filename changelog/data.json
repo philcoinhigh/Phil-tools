@@ -1,30 +1,47 @@
 {
  "phil": {
-  "commit": "a5faa95524",
+  "commit": "e66a8fbf14",
   "date": "2026-11-28"
  },
- "since": "2026-11-07",
+ "since": "2026-11-08",
  "days": [
   {
    "date": "2026-11-28",
    "commits": 0,
-   "merges": 2,
+   "merges": 5,
    "streams": [],
    "programs": [],
    "programsRemoved": 0,
-   "notes": [],
-   "proofsAdded": 2,
+   "notes": [
+    {
+     "path": "docs/phase-1/steveget-scope-routing-v1.md",
+     "title": "SteveGet scope routing v1"
+    },
+    {
+     "path": "docs/phase-1/p9-g3-selected-execution-contract-v1.md",
+     "title": "P9-G3 selected execution: scratch applicability contract"
+    }
+   ],
+   "proofsAdded": 4,
    "proofsChanged": 0,
    "modules": [],
    "grammar": [],
    "headlines": [
     {
-     "sha": "a5faa95524",
-     "subject": "Merged: rocq refinement / replay path cache batch indexed comparison replacement"
+     "sha": "e66a8fbf14",
+     "subject": "Merged: infra / steveget scope routing"
     },
     {
-     "sha": "9eb802f35c",
-     "subject": "Merged: rocq refinement / replay path cache batch indexed comparison append"
+     "sha": "27e0a30b7f",
+     "subject": "Merged: p9 evidence / g3 selected trace refinement 20261128"
+    },
+    {
+     "sha": "27cf9653d6",
+     "subject": "Merged: rocq refinement / replay path cache batch indexed comparison deletion"
+    },
+    {
+     "sha": "a5faa95524",
+     "subject": "Merged: rocq refinement / replay path cache batch indexed comparison replacement"
     }
    ]
   },
@@ -1647,13 +1664,13 @@
   },
   {
    "date": "2026-11-08",
-   "commits": 19,
+   "commits": 18,
    "merges": 12,
    "streams": [
     {
      "name": "FSEM-01",
      "about": "formal semantics: values, ownership and loops",
-     "n": 14
+     "n": 13
     },
     {
      "name": "FSEM-02",
@@ -1708,11 +1725,6 @@
      "rejected": 7
     },
     {
-     "suite": "fsem01-two-owner-source-v1",
-     "accepted": 1,
-     "rejected": 5
-    },
-    {
      "suite": "fsem01-source-affine-v1",
      "accepted": 0,
      "rejected": 5
@@ -1731,6 +1743,11 @@
      "suite": "fsem02-protocol-progression-v1",
      "accepted": 1,
      "rejected": 1
+    },
+    {
+     "suite": "fsem01-two-owner-source-v1",
+     "accepted": 0,
+     "rejected": 2
     },
     {
      "suite": "fsem02-source-offer-replay-v1",
@@ -1811,10 +1828,6 @@
     {
      "path": "docs/phase-1/formal-semantics-product-return-fsem01-v1.md",
      "title": "FSEM-01 — checked two-Bytes product return in one source function"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-two-owner-source-fsem01-v1.md",
-     "title": "FSEM-01 — single-source two-linear-owner borrow conformance"
     }
    ],
    "proofsAdded": 12,
@@ -1830,8 +1843,7 @@
     "Phil.Surface.GrammarV1.SourceIfJoinResource",
     "Phil.Surface.GrammarV1.SourceProductElimination",
     "Phil.Surface.GrammarV1.SourceAffineProduct",
-    "Phil.Surface.GrammarV1.SourceAffineResource",
-    "Phil.Surface.GrammarV1.TwoOwnerBorrowResourceSurface"
+    "Phil.Surface.GrammarV1.SourceAffineResource"
    ],
    "grammar": [],
    "headlines": [
@@ -1850,121 +1862,6 @@
     {
      "sha": "94661934f0",
      "subject": "Merged: impl audit / semantic record atom hm fields"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-07",
-   "commits": 17,
-   "merges": 16,
-   "streams": [
-    {
-     "name": "FSEM-01",
-     "about": "formal semantics: values, ownership and loops",
-     "n": 14
-    },
-    {
-     "name": "CI",
-     "about": "build and test automation",
-     "n": 2
-    }
-   ],
-   "programs": [
-    {
-     "suite": "fsem01-observation-v1",
-     "accepted": 1,
-     "rejected": 1
-    }
-   ],
-   "programsRemoved": 0,
-   "notes": [
-    {
-     "path": "docs/phase-1/formal-semantics-two-owner-context-fsem01-v1.md",
-     "title": "FSEM-01 — bounded two-owner resource-context frame bridge"
-    },
-    {
-     "path": "docs/phase-1/pr-head-ci-supersession-policy-v1.md",
-     "title": "PR-head CI supersession — bounded first rollout"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-resource-context-wire-fsem01-v1.md",
-     "title": "FSEM-01 — exact bounded resource-context extraction and transition evidence"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-checker-state-observation-fsem01-v1.md",
-     "title": "FSEM-01 — resource-context to loan-observation refinement"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-producer-fidelity-fsem01-v1.md",
-     "title": "FSEM-01 — bounded observation producer-fidelity proof"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-source-simulation-fsem01-v1.md",
-     "title": "FSEM-01 — bounded source-run to model simulation"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-observation-wire-fsem01-v1.md",
-     "title": "FSEM-01 — source-derived observation wire v1 and formally checked decoder"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-step-error-bridge-fsem01-v1.md",
-     "title": "FSEM-01 — bounded transition and BorrowEscape error bridge"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-represented-loan-trace-fsem01-v1.md",
-     "title": "FSEM-01 — represented owner identity across production loan checkpoints"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-declaration-identity-bridge-fsem01-v1.md",
-     "title": "FSEM-01 — bounded declaration identity representation bridge"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-binder-name-encoding-fsem01-v1.md",
-     "title": "FSEM-01 — exact local-binder Core.Name encoding (first correspondence slice)"
-    },
-    {
-     "path": "docs/formal-semantics-coordination.md",
-     "title": "Formal-semantics slice claims (FSEM lane)"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-exact-loan-transition-model-fsem01-v1.md",
-     "title": "FSEM-01 — exact owner/loan transition model (first proved slice)"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-loan-transition-trace-fsem01-v1.md",
-     "title": "FSEM-01 — concrete production loan-state checkpoints (bounded v1)"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-loan-state-correspondence-fsem01-v0.md",
-     "title": "FSEM-01 — source, production loan-state, and Rocq correspondence (proposed v0)"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-borrow-resource-bridge-fsem01-v1.md",
-     "title": "FSEM-01 — exact Grammar-v1 borrow identities in the production loan checker"
-    }
-   ],
-   "proofsAdded": 11,
-   "proofsChanged": 7,
-   "modules": [
-    "Phil.Surface.GrammarV1.BorrowResourceSurface"
-   ],
-   "grammar": [],
-   "headlines": [
-    {
-     "sha": "26d584751b",
-     "subject": "FSEM-01: prove two-owner resource frames and source-bound context2 wire"
-    },
-    {
-     "sha": "257a6c38ce",
-     "subject": "CI: expand PR-head supersession to INT-008/009 and FSEM-01 checks"
-    },
-    {
-     "sha": "f13e4d2642",
-     "subject": "Merged: impl audit / subject instance realization revision wires"
-    },
-    {
-     "sha": "d448eac9f4",
-     "subject": "Merged: impl audit / reconcile 1654 typed stage revisions"
     }
    ]
   }
@@ -2177,6 +2074,18 @@
   {
    "date": "2026-11-28",
    "commit": "a5faa95524",
+   "files": 446,
+   "grammar": "64/64",
+   "ranClean": 58,
+   "accepted": 70,
+   "caught": 176,
+   "rejected": 312,
+   "philcAccepts": 3,
+   "philcTried": 11
+  },
+  {
+   "date": "2026-11-28",
+   "commit": "e66a8fbf14",
    "files": 446,
    "grammar": "64/64",
    "ranClean": 58,

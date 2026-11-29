@@ -1,8 +1,8 @@
 {
  "phil": {
-  "commit": "a5faa95524",
+  "commit": "e66a8fbf14",
   "date": "2026-11-28",
-  "subject": "Merge pull request #2058 from abiggerhammer/hamster/rocq-refinement/replay-path-cache-batch-indexed-comparison-replacement"
+  "subject": "Merge pull request #2062 from abiggerhammer/infra/steveget-scope-routing"
  },
  "files": 446,
  "grammar": {
