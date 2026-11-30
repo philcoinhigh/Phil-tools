@@ -3,7 +3,7 @@
   "commit": "e66a8fbf14",
   "date": "2026-11-28"
  },
- "since": "2026-11-08",
+ "since": "2026-11-09",
  "days": [
   {
    "date": "2026-11-28",
@@ -1533,13 +1533,13 @@
   },
   {
    "date": "2026-11-09",
-   "commits": 12,
+   "commits": 11,
    "merges": 11,
    "streams": [
     {
      "name": "FSEM-02",
      "about": "formal semantics: protocols and transfer",
-     "n": 8
+     "n": 7
     },
     {
      "name": "FSEM-01",
@@ -1571,11 +1571,6 @@
     {
      "suite": "fsem02-restricted-source-transfer-v1",
      "accepted": 1,
-     "rejected": 1
-    },
-    {
-     "suite": "fsem02-source-joint-choice-v1",
-     "accepted": 0,
      "rejected": 1
     }
    ],
@@ -1624,13 +1619,9 @@
     {
      "path": "docs/phase-1/formal-semantics-stateful-choice-fsem02-v1.md",
      "title": "FSEM-02 / source-checked stateful choice and endpoint owner ledger"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-source-joint-choice-fsem02-v1.md",
-     "title": "FSEM-02 / bounded source select–offer joint choice"
     }
    ],
-   "proofsAdded": 12,
+   "proofsAdded": 11,
    "proofsChanged": 11,
    "modules": [
     "Phil.Surface.GrammarV1.SourceLinearLoopTransfer",
@@ -1639,8 +1630,7 @@
     "Phil.Surface.GrammarV1.ComponentRestrictedSourceTerminal",
     "Phil.Surface.GrammarV1.ComponentRestrictedSourceClose",
     "Phil.Surface.GrammarV1.ComponentRestrictedRendezvous",
-    "Phil.Surface.GrammarV1.ComponentChoiceStatefulRendezvous",
-    "Phil.Surface.GrammarV1.ComponentChoiceRendezvous"
+    "Phil.Surface.GrammarV1.ComponentChoiceStatefulRendezvous"
    ],
    "grammar": [],
    "headlines": [
@@ -1659,209 +1649,6 @@
     {
      "sha": "ddcfbfb2a2",
      "subject": "FSEM-01 L-2: source Linear loop owner transfer and checked backedge rebind"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-08",
-   "commits": 18,
-   "merges": 12,
-   "streams": [
-    {
-     "name": "FSEM-01",
-     "about": "formal semantics: values, ownership and loops",
-     "n": 13
-    },
-    {
-     "name": "FSEM-02",
-     "about": "formal semantics: protocols and transfer",
-     "n": 4
-    },
-    {
-     "name": "CI",
-     "about": "build and test automation",
-     "n": 1
-    }
-   ],
-   "programs": [
-    {
-     "suite": "fsem01-two-bool-join-telescope-v1",
-     "accepted": 5,
-     "rejected": 18
-    },
-    {
-     "suite": "fsem01-bool-join-telescope-v1",
-     "accepted": 4,
-     "rejected": 15
-    },
-    {
-     "suite": "fsem01-scoped-borrow-join-v1",
-     "accepted": 4,
-     "rejected": 14
-    },
-    {
-     "suite": "fsem01-affine-join-scope-v1",
-     "accepted": 1,
-     "rejected": 14
-    },
-    {
-     "suite": "fsem01-source-product-elimination-v1",
-     "accepted": 1,
-     "rejected": 14
-    },
-    {
-     "suite": "fsem01-nominal-affine-product-v1",
-     "accepted": 1,
-     "rejected": 12
-    },
-    {
-     "suite": "fsem01-source-branch-join-v1",
-     "accepted": 1,
-     "rejected": 10
-    },
-    {
-     "suite": "fsem01-mixed-affine-linear-v1",
-     "accepted": 1,
-     "rejected": 7
-    },
-    {
-     "suite": "fsem01-source-affine-v1",
-     "accepted": 0,
-     "rejected": 5
-    },
-    {
-     "suite": "fsem02-source-offer-v1",
-     "accepted": 1,
-     "rejected": 3
-    },
-    {
-     "suite": "fsem02-source-choice-v1",
-     "accepted": 1,
-     "rejected": 2
-    },
-    {
-     "suite": "fsem02-protocol-progression-v1",
-     "accepted": 1,
-     "rejected": 1
-    },
-    {
-     "suite": "fsem01-two-owner-source-v1",
-     "accepted": 0,
-     "rejected": 2
-    },
-    {
-     "suite": "fsem02-source-offer-replay-v1",
-     "accepted": 0,
-     "rejected": 1
-    }
-   ],
-   "programsRemoved": 0,
-   "notes": [
-    {
-     "path": "docs/phase-1/formal-semantics-two-bool-join-telescope-fsem01-v1.md",
-     "title": "FSEM-01 — source-checked two-slot Bool join telescope"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-source-offer-replay-fsem02-v1.md",
-     "title": "FSEM-02 / bounded source-offer unit-arm branch replay"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-bool-join-telescope-fsem01-v1.md",
-     "title": "FSEM-01 — source-checked nonempty Bool join-state telescope and invariants"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-scoped-borrow-join-fsem01-v1.md",
-     "title": "FSEM-01 — lexical shared loans at source branch/join boundaries"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-source-offer-fsem02-v1.md",
-     "title": "FSEM-02 / source offer catalog totality (bounded v1)"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-affine-join-scope-fsem01-v1.md",
-     "title": "FSEM-01 — source-declared affine branch asymmetry and scoped-local cleanup"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-source-choice-fsem02-v1.md",
-     "title": "FSEM-02 / source-selected choice with checked local successor (bounded v1)"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-source-branch-join-fsem01-v1.md",
-     "title": "FSEM-01 J-1/J-2 — two source predecessors, exact join and terminal exclusion"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-protocol-progression-fsem02-v1.md",
-     "title": "FSEM-02 / exact local protocol-head progression (bounded v1)"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-fsem01-exit-matrix-v1.md",
-     "title": "FSEM-01 resource and local typing: exit-evidence matrix (v1)"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-source-product-elimination-fsem01-v1.md",
-     "title": "FSEM-01 — source product elimination with restored affine and linear owners"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-nominal-affine-product-fsem01-v1.md",
-     "title": "FSEM-01 — source-checked nominal affine and linear product return"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-mixed-affine-linear-fsem01-v1.md",
-     "title": "FSEM-01 — one parsed source function with affine and linear ownership"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-source-affine-fsem01-v1.md",
-     "title": "FSEM-01 — checked source nominal affine ownership and lifecycle"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-finite-context-fsem01-v1.md",
-     "title": "FSEM-01 — finite resource-context projection and general frame models"
-    },
-    {
-     "path": "docs/phase-1/ci-hackage-update-retry-v1.md",
-     "title": "CI: Hackage package-index retry pilot"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-flat-product-fsem01-v1.md",
-     "title": "FSEM-01 — flat source products and mixed-mode contract preservation"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-product-return-fsem01-v1.md",
-     "title": "FSEM-01 — checked two-Bytes product return in one source function"
-    }
-   ],
-   "proofsAdded": 12,
-   "proofsChanged": 13,
-   "modules": [
-    "Phil.Surface.GrammarV1.SourceTwoBoolJoinTelescope",
-    "Phil.Surface.GrammarV1.ComponentOfferReplay",
-    "Phil.Surface.GrammarV1.SourceBoolJoinTelescope",
-    "Phil.Surface.GrammarV1.SourceScopedBorrowJoin",
-    "Phil.Surface.GrammarV1.ComponentOfferCoverage",
-    "Phil.Surface.GrammarV1.SourceAffineIfJoinResource",
-    "Phil.Surface.GrammarV1.ComponentSelectClose",
-    "Phil.Surface.GrammarV1.SourceIfJoinResource",
-    "Phil.Surface.GrammarV1.SourceProductElimination",
-    "Phil.Surface.GrammarV1.SourceAffineProduct",
-    "Phil.Surface.GrammarV1.SourceAffineResource"
-   ],
-   "grammar": [],
-   "headlines": [
-    {
-     "sha": "644be6944b",
-     "subject": "FSEM-01: checked two-slot Bool join-state telescope and ordered resource insertion"
-    },
-    {
-     "sha": "00b640b4e1",
-     "subject": "FSEM-02: replay checked source offer arm through exact local Core progression"
-    },
-    {
-     "sha": "d19d7eafa7",
-     "subject": "CI: retry Hackage update over HTTP/1.1 in certificate jobs"
-    },
-    {
-     "sha": "94661934f0",
-     "subject": "Merged: impl audit / semantic record atom hm fields"
     }
    ]
   }
