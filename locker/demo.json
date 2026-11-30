@@ -120,6 +120,14 @@
    "released": "2AC1ixjEDEB2VR1vUCp7QuCdtCRhrcnfGbJVT1qJyTdnxTjuwAwoEgsF1BhrhqHPmv1hxgyfu6Knj1uCGvSJzxz4",
    "lockUnits": 25890,
    "releaseUnits": 15531
+  },
+  {
+   "day": "2026-11-30",
+   "lock": "2RaHPpHmwybXghsyDdAzpEvRDFiMjeZnX9mTkZXJkiWk",
+   "locked": "iA2jTnub359jRrnmLXFeRrqvJvPKUGumXBmWPAQ97KLeSJRFio7Lp1EmjCaYAMMZFpHJV4ngFu8KkxAXEHabsZf",
+   "released": "2wYxVQGFEgReXs5FhkwopM6Q8jrqgWFF5xTtqxWAfaKr7kf8MRCT9HuiK23VjchjFjFb5GhMuNVZLz7qq6fmodTa",
+   "lockUnits": 25890,
+   "releaseUnits": 15531
   }
  ]
 }
