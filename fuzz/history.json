@@ -150,5 +150,13 @@
   "total": 13445,
   "compared": 8040,
   "findings": 3
+ },
+ {
+  "day": "2026-12-01",
+  "commit": "abf3fc91a1",
+  "seed": 20261201,
+  "total": 11148,
+  "compared": 6661,
+  "findings": 3
  }
 ]

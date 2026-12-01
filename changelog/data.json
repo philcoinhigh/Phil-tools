@@ -1,10 +1,57 @@
 {
  "phil": {
-  "commit": "e66a8fbf14",
-  "date": "2026-11-28"
+  "commit": "abf3fc91a1",
+  "date": "2026-12-01"
  },
- "since": "2026-11-09",
+ "since": "2026-11-10",
  "days": [
+  {
+   "date": "2026-12-01",
+   "commits": 0,
+   "merges": 1,
+   "streams": [],
+   "programs": [],
+   "programsRemoved": 0,
+   "notes": [],
+   "proofsAdded": 0,
+   "proofsChanged": 0,
+   "modules": [],
+   "grammar": [],
+   "headlines": [
+    {
+     "sha": "abf3fc91a1",
+     "subject": "Merged: infra / int011 release hold"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "commits": 0,
+   "merges": 2,
+   "streams": [],
+   "programs": [],
+   "programsRemoved": 0,
+   "notes": [
+    {
+     "path": "docs/phase-2/phase-2-charter.md",
+     "title": "Phil Phase 2 — experimental engineering charter"
+    }
+   ],
+   "proofsAdded": 0,
+   "proofsChanged": 0,
+   "modules": [],
+   "grammar": [],
+   "headlines": [
+    {
+     "sha": "9fca955f01",
+     "subject": "Merged: phase 2 / kickoff charter 20261116"
+    },
+    {
+     "sha": "5b9d9ddd37",
+     "subject": "Merged: infra / r01 llvm18"
+    }
+   ]
+  },
   {
    "date": "2026-11-28",
    "commits": 0,
@@ -1530,127 +1577,6 @@
      "subject": "FSEM-02: source-relative predecessor/successor identity trace across restricted End closure"
     }
    ]
-  },
-  {
-   "date": "2026-11-09",
-   "commits": 11,
-   "merges": 11,
-   "streams": [
-    {
-     "name": "FSEM-02",
-     "about": "formal semantics: protocols and transfer",
-     "n": 7
-    },
-    {
-     "name": "FSEM-01",
-     "about": "formal semantics: values, ownership and loops",
-     "n": 4
-    }
-   ],
-   "programs": [
-    {
-     "suite": "fsem01-linear-loop-transfer-v1",
-     "accepted": 4,
-     "rejected": 19
-    },
-    {
-     "suite": "fsem01-source-bool-break-v1",
-     "accepted": 3,
-     "rejected": 16
-    },
-    {
-     "suite": "fsem01-source-bool-loop-v1",
-     "accepted": 5,
-     "rejected": 13
-    },
-    {
-     "suite": "fsem01-scoped-linear-loop-loan-v1",
-     "accepted": 3,
-     "rejected": 8
-    },
-    {
-     "suite": "fsem02-restricted-source-transfer-v1",
-     "accepted": 1,
-     "rejected": 1
-    }
-   ],
-   "programsRemoved": 0,
-   "notes": [
-    {
-     "path": "docs/phase-1/formal-semantics-source-scoped-loop-loan-fsem01-v1.md",
-     "title": "FSEM-01 L-3 — source-scoped loan before a Linear loop backedge"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-source-linear-loop-transfer-fsem01-v1.md",
-     "title": "FSEM-01 L-2 — parsed-source Linear Bytes loop owner transfer"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-restricted-predecessor-replay-fsem02-v1.md",
-     "title": "FSEM-02: exact restricted rendezvous predecessor replay (non-normative)"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-source-bool-break-fsem01-v1.md",
-     "title": "FSEM-01 L-1 — source loop break, lexical exit and terminal linear completion"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-source-close-carrier-fsem02-v1.md",
-     "title": "FSEM-02: source-close carrier projection integrity (non-normative)"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-source-bool-loop-fsem01-v1.md",
-     "title": "FSEM-01 L-1 — parsed-source Bool loop entry and backedge"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-terminal-close-replay-fsem02-v1.md",
-     "title": "FSEM-02: source terminal-close state replay correspondence (non-normative)"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-source-terminal-obligations-fsem02-v1.md",
-     "title": "FSEM-02: checked-source process and root terminal obligation gate (non-normative)"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-source-terminal-close-fsem02-v1.md",
-     "title": "FSEM-02 / checked source terminal endpoint closure (bounded)"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-restricted-source-transfer-fsem02-v1.md",
-     "title": "FSEM-02 / source-checked restricted send/receive ownership transfer"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-stateful-choice-fsem02-v1.md",
-     "title": "FSEM-02 / source-checked stateful choice and endpoint owner ledger"
-    }
-   ],
-   "proofsAdded": 11,
-   "proofsChanged": 11,
-   "modules": [
-    "Phil.Surface.GrammarV1.SourceLinearLoopTransfer",
-    "Phil.Surface.GrammarV1.SourceBoolLoopBreak",
-    "Phil.Surface.GrammarV1.SourceBoolLoopResource",
-    "Phil.Surface.GrammarV1.ComponentRestrictedSourceTerminal",
-    "Phil.Surface.GrammarV1.ComponentRestrictedSourceClose",
-    "Phil.Surface.GrammarV1.ComponentRestrictedRendezvous",
-    "Phil.Surface.GrammarV1.ComponentChoiceStatefulRendezvous"
-   ],
-   "grammar": [],
-   "headlines": [
-    {
-     "sha": "1724452c56",
-     "subject": "FSEM-01 L-3: source-scoped loan closure before Linear loop reentry"
-    },
-    {
-     "sha": "27e63cc663",
-     "subject": "FSEM-02: replay original restricted rendezvous predecessor at terminal gate"
-    },
-    {
-     "sha": "57812a055f",
-     "subject": "Merged: impl audit / atom manifest checked occurrence revision i replay"
-    },
-    {
-     "sha": "ddcfbfb2a2",
-     "subject": "FSEM-01 L-2: source Linear loop owner transfer and checked backedge rebind"
-    }
-   ]
   }
  ],
  "history": [
@@ -1873,6 +1799,18 @@
   {
    "date": "2026-11-28",
    "commit": "e66a8fbf14",
+   "files": 446,
+   "grammar": "64/64",
+   "ranClean": 58,
+   "accepted": 70,
+   "caught": 176,
+   "rejected": 312,
+   "philcAccepts": 3,
+   "philcTried": 11
+  },
+  {
+   "date": "2026-12-01",
+   "commit": "abf3fc91a1",
    "files": 446,
    "grammar": "64/64",
    "ranClean": 58,
