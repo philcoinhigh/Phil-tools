@@ -1,23 +1,40 @@
 {
  "phil": {
-  "commit": "abf3fc91a1",
+  "commit": "e122632e64",
   "date": "2026-12-01"
  },
- "since": "2026-11-10",
+ "since": "2026-11-11",
  "days": [
   {
    "date": "2026-12-01",
    "commits": 0,
-   "merges": 1,
+   "merges": 2,
    "streams": [],
-   "programs": [],
+   "programs": [
+    {
+     "suite": "fsem01-rec02b-production-v1",
+     "accepted": 0,
+     "rejected": 1
+    }
+   ],
    "programsRemoved": 0,
-   "notes": [],
-   "proofsAdded": 0,
+   "notes": [
+    {
+     "path": "docs/phase-1/formal-semantics-record-production-rec02b-fsem01-v1.md",
+     "title": "REC-02B bounded production record projection"
+    }
+   ],
+   "proofsAdded": 1,
    "proofsChanged": 0,
-   "modules": [],
+   "modules": [
+    "Phil.Surface.GrammarV1.CheckedRecordProjection"
+   ],
    "grammar": [],
    "headlines": [
+    {
+     "sha": "e122632e64",
+     "subject": "Merged: formal semantics / fsem01 rec02b production"
+    },
     {
      "sha": "abf3fc91a1",
      "subject": "Merged: infra / int011 release hold"
@@ -1486,97 +1503,6 @@
      "subject": "Merged: impl audit / mandatory verified final origin"
     }
    ]
-  },
-  {
-   "date": "2026-11-10",
-   "commits": 10,
-   "merges": 3,
-   "streams": [
-    {
-     "name": "FSEM-02",
-     "about": "formal semantics: protocols and transfer",
-     "n": 7
-    },
-    {
-     "name": "FSEM-01",
-     "about": "formal semantics: values, ownership and loops",
-     "n": 2
-    }
-   ],
-   "programs": [
-    {
-     "suite": "fsem01-source-closure-capture-v1",
-     "accepted": 0,
-     "rejected": 17
-    }
-   ],
-   "programsRemoved": 0,
-   "notes": [
-    {
-     "path": "docs/phase-1/formal-semantics-choice-close-prefix-ledgers-fsem02-v1.md",
-     "title": "FSEM-02: both one-sided End-close prefix ledgers (bounded v1)"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-choice-source-successor-trace-fsem02-v1.md",
-     "title": "FSEM-02: select/offer source-relative successor and terminal owner trace (bounded v1)"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-source-successor-trace-fsem02-v1.md",
-     "title": "FSEM-02: restricted source successor-identity trace (bounded v1)"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-restricted-close-diamond-fsem02-v1.md",
-     "title": "FSEM-02: restricted send/receive terminal End close order diamond (bounded v1)"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-terminal-close-diamond-fsem02-v1.md",
-     "title": "FSEM-02: terminal End close order diamond (bounded v1)"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-explicit-peer-close-fsem02-v1.md",
-     "title": "FSEM-02: explicitly authorized peer End closure after source choice (bounded v1)"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-selected-client-close-fsem02-v1.md",
-     "title": "FSEM-02: exact source-selected client close after stateful choice (bounded v1)"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-fsem01-coverage1-v1.md",
-     "title": "FSEM-01 COVERAGE-1 — Grammar-v1 resource/local-typing competence register"
-    },
-    {
-     "path": "docs/phase-1/fsem-claim-release-recovery-v1.md",
-     "title": "FSEM claim-release recovery after Actions startup failures"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-source-closure-capture-fsem01-v1.md",
-     "title": "FSEM-01 C-1 — parsed closure capture ownership and bounded scoped-loan validity"
-    }
-   ],
-   "proofsAdded": 8,
-   "proofsChanged": 2,
-   "modules": [
-    "Phil.Surface.GrammarV1.SourceClosureCapture"
-   ],
-   "grammar": [],
-   "headlines": [
-    {
-     "sha": "fe0944c1b5",
-     "subject": "FSEM-02: source Select/Offer one-sided End prefix owner ledgers"
-    },
-    {
-     "sha": "b4561988e3",
-     "subject": "FSEM-01 COVERAGE-1: audit Grammar-v1 resource competence and gaps"
-    },
-    {
-     "sha": "99dd8f588b",
-     "subject": "FSEM-02: source Select/Offer successor and End owner trace"
-    },
-    {
-     "sha": "3313d69d7c",
-     "subject": "FSEM-02: source-relative predecessor/successor identity trace across restricted End closure"
-    }
-   ]
   }
  ],
  "history": [
@@ -1817,6 +1743,18 @@
    "accepted": 70,
    "caught": 176,
    "rejected": 312,
+   "philcAccepts": 3,
+   "philcTried": 11
+  },
+  {
+   "date": "2026-12-01",
+   "commit": "e122632e64",
+   "files": 447,
+   "grammar": "64/64",
+   "ranClean": 58,
+   "accepted": 70,
+   "caught": 176,
+   "rejected": 313,
    "philcAccepts": 3,
    "philcTried": 11
   }

@@ -1,10 +1,10 @@
 {
  "phil": {
-  "commit": "abf3fc91a1",
+  "commit": "e122632e64",
   "date": "2026-12-01",
-  "subject": "Merge pull request #2072 from abiggerhammer/infra/int011-release-hold"
+  "subject": "Merge pull request #2063 from abiggerhammer/formal-semantics/fsem01-rec02b-production"
  },
- "files": 446,
+ "files": 447,
  "grammar": {
   "accept": {
    "files": 28,
@@ -23,9 +23,9 @@
    "review": 4
   },
   "reject": {
-   "files": 312,
+   "files": 313,
    "caught": 176,
-   "missed": 136
+   "missed": 137
   }
  },
  "suites": [
@@ -271,6 +271,15 @@
    "agree": 6,
    "parsedOnly": 0,
    "missed": 8
+  },
+  {
+   "name": "fsem01-rec02b-production-v1",
+   "expect": "reject",
+   "grammar": false,
+   "files": 1,
+   "agree": 0,
+   "parsedOnly": 0,
+   "missed": 1
   },
   {
    "name": "fsem01-scoped-borrow-join-v1",
@@ -903,6 +912,10 @@
   {
    "file": "test/fixtures/fsem01-rec01-source-record-v1/wrong-return-width.phil",
    "suite": "fsem01-rec01-source-record-v1"
+  },
+  {
+   "file": "test/fixtures/fsem01-rec02b-production-v1/equal-typed.phil",
+   "suite": "fsem01-rec02b-production-v1"
   },
   {
    "file": "test/fixtures/fsem01-scoped-borrow-join-v1/borrow-unrestricted.phil",
