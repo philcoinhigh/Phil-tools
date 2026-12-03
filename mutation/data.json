@@ -1,5 +1,5 @@
 {
- "day": "2026-12-02",
+ "day": "2026-12-03",
  "philCommit": "9344caeeea9b808a11a97c1571f1f63292e7b58e",
  "philRuntimeCommit": "e122632e64190e6421cc697654927df84e375bb3",
  "module": "phil-llvm-phase0-control-codec.ll",
@@ -7,14 +7,14 @@
  "malformed": 74,
  "total": {
   "mutants": 351,
-  "philKills": 218,
+  "philKills": 217,
   "oursKills": 265,
   "eitherKills": 339,
   "survivors": 12
  },
  "server": {
   "mutants": 267,
-  "philKills": 144,
+  "philKills": 143,
   "oursKills": 265,
   "eitherKills": 265,
   "survivors": 2
@@ -62,7 +62,7 @@
   {
    "name": "load",
    "mutants": 60,
-   "philKills": 35,
+   "philKills": 34,
    "oursKills": 60,
    "eitherKills": 60,
    "survivors": 0
@@ -224,7 +224,7 @@
   {
    "name": "server_version",
    "mutants": 43,
-   "philKills": 33,
+   "philKills": 32,
    "oursKills": 43,
    "eitherKills": 43,
    "survivors": 0

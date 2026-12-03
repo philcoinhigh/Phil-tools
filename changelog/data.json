@@ -3,7 +3,7 @@
   "commit": "e122632e64",
   "date": "2026-12-01"
  },
- "since": "2026-11-11",
+ "since": "2026-11-12",
  "days": [
   {
    "date": "2026-12-01",
@@ -1416,91 +1416,6 @@
     {
      "sha": "4a5de0e224",
      "subject": "feat(fsem02): verify two ordered Ping Close refusals and deterministic retry"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-11",
-   "commits": 6,
-   "merges": 3,
-   "streams": [
-    {
-     "name": "FSEM-02",
-     "about": "formal semantics: protocols and transfer",
-     "n": 6
-    }
-   ],
-   "programs": [
-    {
-     "suite": "fsem02-branch-outcome-separation-v1",
-     "accepted": 0,
-     "rejected": 1
-    },
-    {
-     "suite": "fsem02-offer-arm-order-v1",
-     "accepted": 0,
-     "rejected": 1
-    }
-   ],
-   "programsRemoved": 0,
-   "notes": [
-    {
-     "path": "docs/phase-1/formal-semantics-branch-outcome-separation-fsem02-v1.md",
-     "title": "FSEM-02: checked-source choice branch isolation and End outcome separation"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-offer-arm-order-fsem02-v1.md",
-     "title": "FSEM-02: two-branch offer-arm order and exact replay (bounded v1)"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-choice-typed-head-prefix-fsem02-v1.md",
-     "title": "FSEM-02: source Select/Offer typed heads and two End prefix states (bounded v1)"
-    },
-    {
-     "path": "docs/phase-1/audit-verified-final-origin-production-v1.md",
-     "title": "P7 — mandatory verified final origin through the actual ordinary-source producer"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-restricted-typed-head-prefix-fsem02-v1.md",
-     "title": "FSEM-02 — typed restricted Send/Receive head to one-sided End-prefix composition"
-    },
-    {
-     "path": "docs/phase-1/audit-verified-source-systems-production-v1.md",
-     "title": "#1584 P2: source-owned production from actual checked source"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-restricted-terminal-heads-fsem02-v1.md",
-     "title": "FSEM-02 restricted Send/Receive: typed terminal-head correspondence (non-normative)"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-restricted-close-prefix-ledgers-fsem02-v1.md",
-     "title": "FSEM-02 restricted send/receive one-sided terminal owner ledgers"
-    }
-   ],
-   "proofsAdded": 6,
-   "proofsChanged": 2,
-   "modules": [
-    "Phil.Verification.VerifiedFinalOriginProduction",
-    "Phil.Verification.VerifiedStageClosureProduction",
-    "Phil.Surface.GrammarV1.ComponentRestrictedTerminalHead"
-   ],
-   "grammar": [],
-   "headlines": [
-    {
-     "sha": "7b7c51a527",
-     "subject": "FSEM-02: source choice branch End outcome isolation and cross-close rejection"
-    },
-    {
-     "sha": "467abb8836",
-     "subject": "FSEM-02: checked Select/Offer source arm-order and Core replay parity"
-    },
-    {
-     "sha": "6fd601f258",
-     "subject": "FSEM-02: source-replay typed Select/Offer heads through both End-prefix states"
-    },
-    {
-     "sha": "5074ce4382",
-     "subject": "Merged: impl audit / mandatory verified final origin"
     }
    ]
   }
