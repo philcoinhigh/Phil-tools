@@ -3,7 +3,7 @@
   "commit": "e122632e64",
   "date": "2026-12-01"
  },
- "since": "2026-11-12",
+ "since": "2026-11-13",
  "days": [
   {
    "date": "2026-12-01",
@@ -1241,13 +1241,13 @@
   },
   {
    "date": "2026-11-13",
-   "commits": 13,
+   "commits": 12,
    "merges": 2,
    "streams": [
     {
      "name": "FSEM-02",
      "about": "formal semantics: protocols and transfer",
-     "n": 13
+     "n": 12
     }
    ],
    "programs": [],
@@ -1300,13 +1300,9 @@
     {
      "path": "docs/phase-1/formal-semantics-choice-half-close-peer-refusal-retry-fsem02-v1.md",
      "title": "FSEM-02: source choice half-Close, refused peer End, and valid retry"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-source-ping-half-close-nominal-peer-retry-fsem02-v1.md",
-     "title": "FSEM-02: nominal peer refusal after a committed Ping half-Close"
     }
    ],
-   "proofsAdded": 13,
+   "proofsAdded": 12,
    "proofsChanged": 2,
    "modules": [],
    "grammar": [],
@@ -1326,96 +1322,6 @@
     {
      "sha": "4a51fa53e8",
      "subject": "FSEM-02: filter near-miss terminal End ownership without false ambiguity"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-12",
-   "commits": 11,
-   "merges": 5,
-   "streams": [
-    {
-     "name": "FSEM-02",
-     "about": "formal semantics: protocols and transfer",
-     "n": 9
-    }
-   ],
-   "programs": [],
-   "programsRemoved": 0,
-   "notes": [
-    {
-     "path": "docs/phase-1/surface-parser-generic-requirements-recursive-grouping-v1.md",
-     "title": "Generic-requirements list and optional recursive grouping correspondence v1"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-source-ping-half-close-stale-peer-fsem02-v1.md",
-     "title": "FSEM-02: Ping half-closed peer refusal, stale replay and eventual Close"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-source-ping-double-refusal-retry-fsem02-v1.md",
-     "title": "FSEM-02: paired refused terminal Closes and deterministic retry"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-source-ping-close-refusal-retry-fsem02-v1.md",
-     "title": "FSEM-02: source Ping terminal Close refusal and exact retry"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-source-ping-joint-close-diamond-fsem02-v1.md",
-     "title": "FSEM-02: source Ping post-rendezvous terminal Close diamond"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-source-ping-joint-nominal-refusal-fsem02-v1.md",
-     "title": "FSEM-02: source Ping two-process nominal refusal"
-    },
-    {
-     "path": "docs/phase-1/surface-parser-generic-requirement-recursive-grouping-v1.md",
-     "title": "Generic-requirement recursive grouping correspondence v1"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-source-ping-joint-atomicity-fsem02-v1.md",
-     "title": "FSEM-02: source Ping joint successor freshness and atomic refusal"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-ping-successor-freshness-fsem02-v1.md",
-     "title": "FSEM-02: source Ping successor freshness and borrowed-owner frame"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-ping-terminal-nominal-gates-fsem02-v1.md",
-     "title": "FSEM-02: source Ping terminal Close nominal gates"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-ping-nominal-origin-gates-fsem02-v1.md",
-     "title": "FSEM-02: source-derived Ping nominal Send/Receive gates"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-offer-nominal-origin-gates-fsem02-v1.md",
-     "title": "FSEM-02: source-offer nominal instance and role fail-closed gates"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-offer-successor-freshness-fsem02-v1.md",
-     "title": "FSEM-02: source offer successor freshness and spectator frame"
-    }
-   ],
-   "proofsAdded": 17,
-   "proofsChanged": 23,
-   "modules": [],
-   "grammar": [],
-   "headlines": [
-    {
-     "sha": "b080526f0b",
-     "subject": "FSEM-02: replay rejected Ping terminal Closes with exact peer-state preservation"
-    },
-    {
-     "sha": "73c4511dfa",
-     "subject": "Merged: rocq refinement / requirements list recursive grouping"
-    },
-    {
-     "sha": "7e31cfd867",
-     "subject": "test(fsem02): verify half-closed Ping peer refusal and stale replay"
-    },
-    {
-     "sha": "4a5de0e224",
-     "subject": "feat(fsem02): verify two ordered Ping Close refusals and deterministic retry"
     }
    ]
   }
