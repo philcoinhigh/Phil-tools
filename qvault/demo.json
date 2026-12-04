@@ -3,6 +3,26 @@
  "wallet": "QjySo3L33gPqJsBcEjx4pchjkmtN9DoMeyQrx1W5TnA",
  "vaults": [
   {
+   "day": "2026-12-04",
+   "vault": "C4TGTLSwuQqYWzmYGPmzQxsrB2cEfkix34BTcjo2ehni",
+   "opened": "6Tts6qc3g2XPUrsj9BV7xVYo15feoWY9NNr3LCnMhUPzUNvkNqFqMtMsjcdAfR7zH827Sq3UoKK6JdnV7RZXFgJ",
+   "feePayer": "5kHhhnVLLAsRDrBkjmLmjC4FEuvPYnzB6b9zE2JD7wpK",
+   "spends": [
+    {
+     "amount": "8000000",
+     "signature": "3QbBH4Sv5Q1dRxaogMMHDWF4LT5ZhygAKqSkFy9FiRpoKAds4VL1ywEXsJpVjqoPLYXg1pHZM18n2oQgVB7sXXDG",
+     "units": 543740,
+     "hashSteps": 2040
+    },
+    {
+     "amount": "12000000",
+     "signature": "3oMWCcwWpNn1hWDkxHKMNV1FtsHrHL8phSoc9LBgZ3WPBbfR1htVd763hN7CfvVGkKHyckFQEy2z6FjE1XYWNBCo",
+     "units": 543721,
+     "hashSteps": 2040
+    }
+   ]
+  },
+  {
    "day": "2026-12-03",
    "vault": "Hr6mboQmEQNUrxAB3VaWEvPfiaL1H8uVdG6hsmxC9nBh",
    "opened": "HTWXJnkJmucwVnUtmWBvh9JKFWazFmi9FJsCPXNr57igYrYdMgYBWuHDmKbtZ6DJPRXyzMnHKHn7otQK76f6iVe",
@@ -259,26 +279,6 @@
      "signature": "veuudWSZSoSt2C9eQJ7iPHxbSbYhd8jxiDR6LC2ykyc5vembBC23heDRrENoZb2DU4rZUDgqvYV3caMNvkg9aPN",
      "units": 610119,
      "hashSteps": 2295
-    }
-   ]
-  },
-  {
-   "day": "2026-11-20",
-   "vault": "AqjVqXCrLNjhLEThzrE5LrMmEZtxX4BAHEGyubBMtrqZ",
-   "opened": "45Ve3TXfHJ46qBQqsfoyUrQ6fLWHHXkQzk8wRcFkMgNXXGhTa6EJAdudahw8aij6pVbqJaekoPFsuiH6xe9kHkvF",
-   "feePayer": "JBsAAqdQaYCFRiXQA3ZDTmB2NdmUYD34zutaQkf7249j",
-   "spends": [
-    {
-     "amount": "8000000",
-     "signature": "3CwaNLfyf8TogPrTXy1ahw9SpR3upi3tACDCrvSbNoZDC79AHM6iLsKx41jrgq3TBVwJa5hxBoPUYJjzTTGAyarQ",
-     "units": 610040,
-     "hashSteps": 2295
-    },
-    {
-     "amount": "12000000",
-     "signature": "5YfTjC46s65ccG3qyFLDQFqvmsunh3UxHaQ2tnAts95w6VKFhGXKMNT6PsZkKqdgFTBZnCFknfXHWR6RQmQXKNLw",
-     "units": 543721,
-     "hashSteps": 2040
     }
    ]
   }
