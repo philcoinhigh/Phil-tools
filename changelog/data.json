@@ -3,7 +3,7 @@
   "commit": "e122632e64",
   "date": "2026-12-01"
  },
- "since": "2026-11-13",
+ "since": "2026-11-14",
  "days": [
   {
    "date": "2026-12-01",
@@ -1129,13 +1129,13 @@
   },
   {
    "date": "2026-11-14",
-   "commits": 10,
+   "commits": 9,
    "merges": 10,
    "streams": [
     {
      "name": "FSEM-02",
      "about": "formal semantics: protocols and transfer",
-     "n": 10
+     "n": 9
     }
    ],
    "programs": [],
@@ -1208,13 +1208,9 @@
     {
      "path": "docs/phase-1/formal-semantics-choice-crosswired-context-gate-fsem02-v1.md",
      "title": "FSEM-02 — crosswired process-local terminal End contexts (non-normative)"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-choice-missing-context-gate-fsem02-v1.md",
-     "title": "FSEM-02 — terminal End missing protocol-context gate (non-normative)"
     }
    ],
-   "proofsAdded": 13,
+   "proofsAdded": 12,
    "proofsChanged": 1,
    "modules": [
     "Phil.Verification.P8SemanticFormCodec"
@@ -1236,92 +1232,6 @@
     {
      "sha": "9f9a79ff9e",
      "subject": "Merged: p9 evidence / e2 sealed source check events"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-13",
-   "commits": 12,
-   "merges": 2,
-   "streams": [
-    {
-     "name": "FSEM-02",
-     "about": "formal semantics: protocols and transfer",
-     "n": 12
-    }
-   ],
-   "programs": [],
-   "programsRemoved": 0,
-   "notes": [
-    {
-     "path": "docs/phase-1/formal-semantics-choice-owner-cardinality-trichotomy-fsem02-v1.md",
-     "title": "FSEM-02 — finite End-owner cardinality trichotomy (non-normative)"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-choice-complete-ambiguity-list-fsem02-v1.md",
-     "title": "FSEM-02: full multi-owner terminal ambiguity enumeration"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-choice-multialias-cardinality-fsem02-v1.md",
-     "title": "FSEM-02: mixed owner cardinality and arbitrary near-miss keys"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-choice-nearmiss-close-fsem02-v1.md",
-     "title": "FSEM-02: terminal End near-miss owners do not create false ambiguity"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-choice-ambiguous-close-fsem02-v1.md",
-     "title": "FSEM-02: ambiguous terminal End ownership refuses before nominal authority"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-choice-activation-close-fsem02-v1.md",
-     "title": "FSEM-02: population and activation gates before terminal End close"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-choice-local-end-name-refusal-fsem02-v1.md",
-     "title": "FSEM-02: exact local terminal End name is required under the right process"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-choice-cross-process-close-fsem02-v1.md",
-     "title": "FSEM-02: cross-process terminal End adoption is rejected"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-choice-fully-closed-no-resurrection-fsem02-v1.md",
-     "title": "FSEM-02: no source choice or terminal End resurrection after complete closure"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-choice-half-close-predecessor-replay-fsem02-v1.md",
-     "title": "FSEM-02: consumed source-choice predecessor cannot replay across a terminal half-Close"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-choice-half-close-nominal-peer-retry-fsem02-v1.md",
-     "title": "FSEM-02: source choice nominal peer refusal after committed half-Close"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-choice-half-close-peer-refusal-retry-fsem02-v1.md",
-     "title": "FSEM-02: source choice half-Close, refused peer End, and valid retry"
-    }
-   ],
-   "proofsAdded": 12,
-   "proofsChanged": 2,
-   "modules": [],
-   "grammar": [],
-   "headlines": [
-    {
-     "sha": "d8d52ec2a6",
-     "subject": "FSEM-02: classify zero, unique, and multiple terminal End owners in native/Core traces"
-    },
-    {
-     "sha": "edbfd23767",
-     "subject": "fsem-02: preserve complete exact End ambiguity population in finite model and native replay"
-    },
-    {
-     "sha": "821e2e24c5",
-     "subject": "fsem-02: multi-alias exact owner cardinality source replay and finite Rocq proof"
-    },
-    {
-     "sha": "4a51fa53e8",
-     "subject": "FSEM-02: filter near-miss terminal End ownership without false ambiguity"
     }
    ]
   }
