@@ -7,11 +7,11 @@ Phil's module did not compile for Solana as it stands:
 fatal error: error in backend: Unsupported dynamic stack allocation
 PLEASE submit a bug report to https://github.com/llvm/llvm-project/issues/ and include the crash backtrace, preprocessed source, and associated run script.
 Stack dump:
-0.	Program arguments: /home/runner/.cache/solana/v1.57/platform-tools/llvm/bin/clang -O2 -target sbf -fPIC -Wno-override-module -c /tmp/tmp.4jt9DX4G82/phil.ll -o /tmp/tmp.4jt9DX4G82/phil.o
+0.	Program arguments: /home/runner/.cache/solana/v1.57/platform-tools/llvm/bin/clang -O2 -target sbf -fPIC -Wno-override-module -c /tmp/tmp.OPPBbHDURu/phil.ll -o /tmp/tmp.OPPBbHDURu/phil.o
 1.	Code generation
 moved 11 stack slots to the top of their functions
 stack slots moved to function tops: true
--rwxr-xr-x 1 runner runner 34192 Dec  5 07:43 burn/out/phil_burn.so
+-rwxr-xr-x 1 runner runner 34192 Dec  6 07:41 burn/out/phil_burn.so
 undefined symbols (these must all be Solana's own calls):
      0: 0000000000000000     0 NOTYPE  LOCAL  DEFAULT   UND 
      9: 0000000000000000     0 NOTYPE  GLOBAL DEFAULT   UND sol_log_
@@ -34,44 +34,9 @@ ok   the sender was paid the pot, less the network fee
 ok   the vault kept only its reserve and counted the burn 
 ok   the pot cannot be taken twice 
 {"ok":true,"openUnits":4508,"burnUnits":8417}
-devnet wallet QjySo3L33gPqJsBcEjx4pchjkmtN9DoMeyQrx1W5TnA holds 15.87824046 SOL
+devnet wallet QjySo3L33gPqJsBcEjx4pchjkmtN9DoMeyQrx1W5TnA holds 15.69602891 SOL
 program HnBrhasgMUQU9fUrQHsKnPdxSzLCHXvSzwEviYfn2ecq is deployed and unchanged
-demo: sent 0.01 SOL of stand-in fees, burned 1000000 coins, paid 0.01 SOL; burn 34
---- higher.fun devnet: a coin whose creator is a burn vault ---
-higher.fun devnet proof: starting
-ok   Raydium's SDK is loaded
-ok   open the vault and fund its creator address: 4bMwJPhiqpU8e1NjJibK7wsN21VuytiXp8YkCQ3Rah6ys2Vr5EyUNwjsfekGscVdTXmnnyGGAQMxGKRxj9hMEf7J
-ok   launch the coin with the vault's address as creator: 5Z9Su6PjEDhsRWZvEKdEZ8vKctwGK7ATTp2HZ1cckSHavsKu2GS8jPHrsva5XHtCD5XHJe6LRWRssdTBjdQzRTS7
-ok   LaunchLab records the vault's address as the coin's creator: 5qrkMioLr8oAVW2Ue66FFeiA2UKJsbjcoWjAYnNKkVxo
-ok   buy 0.15 SOL of the coin: 5YABDz4YraCj2Cm7uq7DPQLGZL9xVEfj3cVZT3vywevA36cDatWtHikhLHCvtNLCpFw3PsreCnoix6S1havzvKQS
-ok   creator fees waiting in LaunchLab's vault for that address: 375000 lamports
-ok   fund a stranger: ebf1QHhLs9Aj52KoqNArLRBCQyE5MT46nQei5kAsFfZiJqqBoimhWQhHvYAJ7RaZZQq3iB5YCipjW73FjBv9toe
-ok   roll the creator fees into the vault, sent by a stranger: 3hptzPb8tgaqqvEtNyHbCabZpz5wuSKBtpZPbZRKJZW1r1uxEAvcxMugrU8e7Lp8xbW1kUNQeJGtNrH4CWZqwaUT
-ok   every lamport of the creator fees is in the vault: 375000
-ok   burn a million coins and take the pot: 5T6JMfKUN14oTejVSsWJGULaVAfR1kT3UmQAskGAnw7C9RkdsZSxgdGuDVfM6hheVPPgr4Y6bJuu9f2fZY7RDwxX
-ok   1000000 coins burned for a pot of 375000 lamports, all of it creator fees
-{
- "ok": true,
- "day": "2026-12-05",
- "network": "devnet",
- "program": "HnBrhasgMUQU9fUrQHsKnPdxSzLCHXvSzwEviYfn2ecq",
- "launchlab": "DRay6fNdQ5J82H7xV6uq2aV3mNrUZ1J4PgSKsWgptcm6",
- "platform": "5YMKfjGk6sigE6baKyGGCHDQjJTEHHVLSF3cXNvLKKfJ",
- "vault": "6cTT9CoZjuXouCisqcidzozTjmiLbG8FsS2LhwucWFd9",
- "creator": "5qrkMioLr8oAVW2Ue66FFeiA2UKJsbjcoWjAYnNKkVxo",
- "mint": "9fyzJyz5ysdunvpfYd9ARtUmL3aJXEJFo4mXVQccnb1w",
- "pool": "CZ97NX79pTsaC3oPMo54UVwaf6ubwcFeyaoNzo75kLzo",
- "boughtLamports": "150000000",
- "feeLamports": "375000",
- "potLamports": "375000",
- "burnedUnits": "1000000000000",
- "signatures": {
-  "opened": "4bMwJPhiqpU8e1NjJibK7wsN21VuytiXp8YkCQ3Rah6ys2Vr5EyUNwjsfekGscVdTXmnnyGGAQMxGKRxj9hMEf7J",
-  "launched": "5Z9Su6PjEDhsRWZvEKdEZ8vKctwGK7ATTp2HZ1cckSHavsKu2GS8jPHrsva5XHtCD5XHJe6LRWRssdTBjdQzRTS7",
-  "bought": "5YABDz4YraCj2Cm7uq7DPQLGZL9xVEfj3cVZT3vywevA36cDatWtHikhLHCvtNLCpFw3PsreCnoix6S1havzvKQS",
-  "rolled": "3hptzPb8tgaqqvEtNyHbCabZpz5wuSKBtpZPbZRKJZW1r1uxEAvcxMugrU8e7Lp8xbW1kUNQeJGtNrH4CWZqwaUT",
-  "burned": "5T6JMfKUN14oTejVSsWJGULaVAfR1kT3UmQAskGAnw7C9RkdsZSxgdGuDVfM6hheVPPgr4Y6bJuu9f2fZY7RDwxX"
- }
-}
-https://github.com/philcoinhigh/Phil-tools/actions/runs/47495490235
+demo: sent 0.01 SOL of stand-in fees, burned 1000000 coins, paid 0.01 SOL; burn 35
+higher.fun devnet proof: last run 2026-12-05, skipping
+https://github.com/philcoinhigh/Phil-tools/actions/runs/47624144864
 nightly chain: asked for giveaway.yml
