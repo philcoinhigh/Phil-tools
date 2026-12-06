@@ -3,7 +3,7 @@
   "commit": "e122632e64",
   "date": "2026-12-01"
  },
- "since": "2026-11-14",
+ "since": "2026-11-15",
  "days": [
   {
    "date": "2026-12-01",
@@ -1006,13 +1006,13 @@
   },
   {
    "date": "2026-11-15",
-   "commits": 15,
+   "commits": 14,
    "merges": 5,
    "streams": [
     {
      "name": "FSEM-02",
      "about": "formal semantics: protocols and transfer",
-     "n": 10
+     "n": 9
     },
     {
      "name": "CI",
@@ -1096,13 +1096,9 @@
     {
      "path": "docs/phase-1/formal-semantics-source-ping-shared-server-contention-fsem02-v1.md",
      "title": "FSEM-02 shared-Server Ping contention (non-normative)"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-source-ping-shared-client-contention-fsem02-v1.md",
-     "title": "FSEM-02 shared-Client Ping contention (non-normative)"
     }
    ],
-   "proofsAdded": 15,
+   "proofsAdded": 14,
    "proofsChanged": 0,
    "modules": [
     "Phil.Surface.GrammarV1.SourceClosureCaptureCorrespondence"
@@ -1124,114 +1120,6 @@
     {
      "sha": "96e7b67e6b",
      "subject": "docs: add Community & Sponsorship and verified Philcoin mint"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-14",
-   "commits": 9,
-   "merges": 10,
-   "streams": [
-    {
-     "name": "FSEM-02",
-     "about": "formal semantics: protocols and transfer",
-     "n": 9
-    }
-   ],
-   "programs": [],
-   "programsRemoved": 0,
-   "notes": [
-    {
-     "path": "docs/phase-1/formal-semantics-source-ping-disjoint-pairs-fsem02-v1.md",
-     "title": "FSEM-02 disjoint Ping pair schedule commutation (non-normative)"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-source-ping-third-process-frame-fsem02-v1.md",
-     "title": "FSEM-02 Ping joint uninvolved-process frame (non-normative)"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-source-ping-joint-gate-priority-fsem02-v1.md",
-     "title": "FSEM-02 Ping joint nominal/projection/resource gate priority (non-normative)"
-    },
-    {
-     "path": "docs/phase-1/p9-e2-source-check-event-provenance-v1.md",
-     "title": "P9-E2: original checker events in actual P2/P6 source production"
-    },
-    {
-     "path": "docs/phase-1/p9-e1-ordinary-checker-event-observations-v1.md",
-     "title": "P9-E1: original ordinary source-checker evidence observations"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-source-ping-joint-context-resource-order-fsem02-v1.md",
-     "title": "FSEM-02 — source Ping joint context/resource diagnostic precedence (non-normative)"
-    },
-    {
-     "path": "docs/phase-1/p8-c2-recursive-canonical-order-boundary-v1.md",
-     "title": "P8-C2 — recursive native ordering and concrete canonical octet keys (PARTIAL)"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-source-ping-joint-resource-gates-fsem02-v1.md",
-     "title": "FSEM-02 — source Ping joint predecessor resource gates (non-normative)"
-    },
-    {
-     "path": "docs/phase-1/p8-c1-unicode-utf8-scalar-boundary-v1.md",
-     "title": "P8-C1 — strict Unicode scalar / UTF-8 byte grammar (PARTIAL)"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-choice-triple-fault-gate-fsem02-v1.md",
-     "title": "FSEM-02 — ordered terminal End triple-fault recovery (non-normative)"
-    },
-    {
-     "path": "docs/phase-1/p8-canonical-form-representation-boundary-v1.md",
-     "title": "P8-B native data-level candidate representation, 2026-11-14"
-    },
-    {
-     "path": "docs/phase-1/p9-event-assumption-consumer-census-v1.md",
-     "title": "P9-A: native final-use / erasure / imported-assumption predecessor census"
-    },
-    {
-     "path": "docs/phase-1/p8-accepted-domain-representation-census-v1.md",
-     "title": "P8-A — accepted-domain representation census and counterexample ledger"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-choice-outcome-resource-gate-fsem02-v1.md",
-     "title": "FSEM-02 — terminal End outcome/resource precedence (non-normative)"
-    },
-    {
-     "path": "docs/phase-1/p8-p9-autonomous-lane-coordination-2026-11-14.md",
-     "title": "P8/P9 autonomous proof-lane coordination — 2026-11-14"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-choice-resource-agreement-gate-fsem02-v1.md",
-     "title": "FSEM-02 — terminal End resource-map agreement gate (non-normative)"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-choice-crosswired-context-gate-fsem02-v1.md",
-     "title": "FSEM-02 — crosswired process-local terminal End contexts (non-normative)"
-    }
-   ],
-   "proofsAdded": 12,
-   "proofsChanged": 1,
-   "modules": [
-    "Phil.Verification.P8SemanticFormCodec"
-   ],
-   "grammar": [],
-   "headlines": [
-    {
-     "sha": "e9af09dcaf",
-     "subject": "FSEM-02: check disjoint source Ping pair commutation and refusal with conditional Rocq frame"
-    },
-    {
-     "sha": "b2113fa090",
-     "subject": "FSEM-02: frame uninvolved active process through source Ping rendezvous"
-    },
-    {
-     "sha": "a542082847",
-     "subject": "fsem02: check Ping joint nominal and projection gates before resource transition"
-    },
-    {
-     "sha": "9f9a79ff9e",
-     "subject": "Merged: p9 evidence / e2 sealed source check events"
     }
    ]
   }
