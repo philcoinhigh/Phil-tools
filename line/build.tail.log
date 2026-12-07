@@ -1,6 +1,6 @@
 warning: This `cargo-build-sbf` was installed with the Solana CLI. Install the latest version with `cargo install cargo-build-sbf`, then either delete or rename `/home/runner/.local/share/solana/install/active_release/bin/cargo-build-sbf`, or place `/home/runner/.cargo/bin` before `/home/runner/.local/share/solana/install/active_release/bin` in your PATH.
 Downloading platform-tools v1.57
-[2026-12-06T07:47:08.473773122Z ERROR cargo_build_sbf::toolchain] Failed to install platform-tools: Failed to parse Github response: error decoding response body
+[2026-12-07T08:11:48.493626818Z ERROR cargo_build_sbf::toolchain] Failed to install platform-tools: Failed to parse Github response: error decoding response body
 No SBF clang found
-https://github.com/philcoinhigh/Phil-tools/actions/runs/47624562143
+https://github.com/philcoinhigh/Phil-tools/actions/runs/47778142077
 nightly chain: asked for qvault.yml
