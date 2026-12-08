@@ -1,21 +1,21 @@
 {
  "phil": {
-  "commit": "e122632e64",
-  "date": "2026-12-01"
+  "commit": "f68ce827ec",
+  "date": "2026-12-08"
  },
- "seed": 20261207,
+ "seed": 20261208,
  "seconds": 120,
  "tried": {
-  "scalar": 8376,
-  "mutated": 5584,
+  "scalar": 1632,
+  "mutated": 1088,
   "stress": 47,
-  "total": 14007
+  "total": 2767
  },
- "accepted": 6496,
- "refused": 6961,
- "refusalKinds": 9,
- "compared": 8376,
- "simCompared": 6153,
+ "accepted": 1277,
+ "refused": 1353,
+ "refusalKinds": 22,
+ "compared": 1632,
+ "simCompared": 1195,
  "findings": {
   "crash": 1,
   "hang": 0,

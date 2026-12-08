@@ -1,10 +1,34 @@
 {
  "phil": {
-  "commit": "e122632e64",
-  "date": "2026-12-01"
+  "commit": "f68ce827ec",
+  "date": "2026-12-08"
  },
- "since": "2026-11-16",
+ "since": "2026-11-17",
  "days": [
+  {
+   "date": "2026-12-08",
+   "commits": 0,
+   "merges": 1,
+   "streams": [],
+   "programs": [],
+   "programsRemoved": 0,
+   "notes": [
+    {
+     "path": "docs/phase-1/native-u32-closed-arithmetic-v1.md",
+     "title": "Closed U32 arithmetic in ordinary runnable main"
+    }
+   ],
+   "proofsAdded": 0,
+   "proofsChanged": 0,
+   "modules": [],
+   "grammar": [],
+   "headlines": [
+    {
+     "sha": "f68ce827ec",
+     "subject": "Merged: arith / n1 a closed u32 r2"
+    }
+   ]
+  },
   {
    "date": "2026-12-01",
    "commits": 0,
@@ -779,13 +803,13 @@
   },
   {
    "date": "2026-11-17",
-   "commits": 9,
+   "commits": 8,
    "merges": 6,
    "streams": [
     {
      "name": "FSEM-02",
      "about": "formal semantics: protocols and transfer",
-     "n": 9
+     "n": 8
     }
    ],
    "programs": [],
@@ -826,13 +850,9 @@
     {
      "path": "docs/phase-1/formal-semantics-source-ping-adaptive-cross-peer-head-resource-shape-retry-fsem02-v1.md",
      "title": "FSEM-02 — adaptive cross-peer head/resource-shape diagnostic precedence"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-source-ping-adaptive-cross-peer-head-owner-retry-fsem02-v1.md",
-     "title": "FSEM-02 — adaptive cross-peer projected-head / missing-owner precedence"
     }
    ],
-   "proofsAdded": 16,
+   "proofsAdded": 15,
    "proofsChanged": 24,
    "modules": [],
    "grammar": [],
@@ -852,155 +872,6 @@
     {
      "sha": "bb95038f39",
      "subject": "FSEM-02: triple post-repair reinjection and six-order restoration (bounded)"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-16",
-   "commits": 19,
-   "merges": 8,
-   "streams": [
-    {
-     "name": "FSEM-01",
-     "about": "formal semantics: values, ownership and loops",
-     "n": 10
-    },
-    {
-     "name": "FSEM-02",
-     "about": "formal semantics: protocols and transfer",
-     "n": 7
-    }
-   ],
-   "programs": [
-    {
-     "suite": "fsem01-j6-two-affine-source-v1",
-     "accepted": 3,
-     "rejected": 15
-    },
-    {
-     "suite": "fsem01-linear-join-telescope-v1",
-     "accepted": 2,
-     "rejected": 12
-    },
-    {
-     "suite": "fsem01-data05a-nested-product-v1",
-     "accepted": 2,
-     "rejected": 11
-    }
-   ],
-   "programsRemoved": 0,
-   "notes": [
-    {
-     "path": "docs/phase-1/formal-semantics-source-ping-adaptive-head-resource-priority-retry-fsem02-v1.md",
-     "title": "FSEM-02: paired projected-head and linear-resource faults after adaptive half-Close"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-source-ping-adaptive-free-peer-resource-shape-retry-fsem02-v1.md",
-     "title": "FSEM-02: malformed free-peer linear resource shapes after adaptive half-Close"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-source-ping-adaptive-free-peer-resource-retry-fsem02-v1.md",
-     "title": "FSEM-02: missing free-peer predecessor owners after adaptive half-Close"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-nested-product-data05b-fsem01-v1.md",
-     "title": "FSEM-01 DATA-05B — two actual Surface eliminations for bounded nested source"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-nested-product-data05a-fsem01-v1.md",
-     "title": "FSEM-01 DATA-05A — source-derived nested tuple ownership foundation"
-    },
-    {
-     "path": "docs/mhb-atc-immutable-publisher.md",
-     "title": "MHB-ATC A3 — dedicated GitHub App / immutable PR heads"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-source-ping-adaptive-free-peer-head-retry-fsem02-v1.md",
-     "title": "FSEM-02: rejected free-peer heads after adaptive half-Close, then exact retry"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-source-failure-corr8-fsem01-v1.md",
-     "title": "FSEM-01 CORR-8 — original-source pre-join failure-prefix correspondence"
-    },
-    {
-     "path": "docs/phase-2/mhb-atc-auto-admission.md",
-     "title": "MHB-ATC opt-in scheduled admission (A1)"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-two-affine-join-j6a-fsem01-v1.md",
-     "title": "FSEM-01 J-6A — distinct-owner Affine join groundwork"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-linear-join-j5-fsem01-v1.md",
-     "title": "FSEM-01 J-5 — source-checked Linear Bytes[N] join-state slot"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-source-ping-adaptive-half-close-suffix-fsem02-v1.md",
-     "title": "FSEM-02: adaptive partner reselection after terminal half-Close"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-terminal-predecessors-corr7-fsem01-v1.md",
-     "title": "FSEM-01 CORR-7 / J-4 — terminal-aware predecessor joins"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-source-ping-adaptive-partner-suffix-fsem02-v1.md",
-     "title": "FSEM-02: adaptive partner choice after a committed Ping prefix"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-mixed-join-corr6-fsem01-v1.md",
-     "title": "FSEM-01 CORR-6 / J-3 — executable finite mixed-resource branch join"
-    },
-    {
-     "path": "docs/phase-1/p8-f1-recursive-inversion.md",
-     "title": "P8-F1 — universal finite canonical structural-wire inversion"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-linear-trace-corr5-fsem01-v1.md",
-     "title": "FSEM-01 CORR-5: source-derived executable finite Linear traces"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-source-ping-partial-partner-prefix-fsem02-v1.md",
-     "title": "FSEM-02: partial external Ping partner selection and cross-rematch refusal"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-linear-step-corr4-fsem01-v1.md",
-     "title": "FSEM-01 CORR-4: executable finite Linear consume/insert correspondence"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-join-loop-corr3-fsem01-v1.md",
-     "title": "FSEM-01 CORR-3: finite four-zone source-cut to Rocq model relation"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-source-ping-partner-selection-fsem02-v1.md",
-     "title": "FSEM-02: externally chosen typed Ping partner selection"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-join-loop-corr2-fsem01-v1.md",
-     "title": "FSEM-01 CORR-2: bounded join/loop native resource-cut and failure-prefix replay"
-    }
-   ],
-   "proofsAdded": 25,
-   "proofsChanged": 0,
-   "modules": [
-    "Phil.Surface.GrammarV1.SourceLinearJoinTelescope"
-   ],
-   "grammar": [],
-   "headlines": [
-    {
-     "sha": "d5008898f9",
-     "subject": "fsem-02: test combined adaptive free-peer head/resource diagnostic priority and exact repair"
-    },
-    {
-     "sha": "b1b89ac8de",
-     "subject": "FSEM-01 DATA-05B: source-derived nested ownership through two actual Surface eliminations"
-    },
-    {
-     "sha": "9d3dbd1ec7",
-     "subject": "FSEM-02: reject malformed free-peer linear resource shapes after adaptive half-Close"
-    },
-    {
-     "sha": "5b69a24e04",
-     "subject": "fsem-02: refuse missing free-peer linear owner after adaptive half-close"
     }
    ]
   }
@@ -1249,6 +1120,18 @@
   {
    "date": "2026-12-01",
    "commit": "e122632e64",
+   "files": 447,
+   "grammar": "64/64",
+   "ranClean": 58,
+   "accepted": 70,
+   "caught": 176,
+   "rejected": 313,
+   "philcAccepts": 3,
+   "philcTried": 11
+  },
+  {
+   "date": "2026-12-08",
+   "commit": "f68ce827ec",
    "files": 447,
    "grammar": "64/64",
    "ranClean": 58,

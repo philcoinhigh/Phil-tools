@@ -1,8 +1,8 @@
 {
  "phil": {
-  "commit": "e122632e64",
-  "date": "2026-12-01",
-  "subject": "Merge pull request #2063 from abiggerhammer/formal-semantics/fsem01-rec02b-production"
+  "commit": "f68ce827ec",
+  "date": "2026-12-08",
+  "subject": "Merge pull request #2080 from abiggerhammer/arith/n1-a-closed-u32-r2"
  },
  "files": 447,
  "grammar": {
