@@ -3,7 +3,7 @@
   "commit": "f68ce827ec",
   "date": "2026-12-08"
  },
- "since": "2026-11-17",
+ "since": "2026-11-18",
  "days": [
   {
    "date": "2026-12-08",
@@ -698,13 +698,13 @@
   },
   {
    "date": "2026-11-18",
-   "commits": 14,
+   "commits": 13,
    "merges": 7,
    "streams": [
     {
      "name": "FSEM-02",
      "about": "formal semantics: protocols and transfer",
-     "n": 11
+     "n": 10
     },
     {
      "name": "FSEM-01",
@@ -770,13 +770,9 @@
     {
      "path": "docs/phase-1/formal-semantics-restricted-receiver-binder-gate-fsem02-v1.md",
      "title": "FSEM-02 — exact restricted receiver-binder correspondence gate"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-source-ping-partial-mask-reversibility-fsem02-v1.md",
-     "title": "FSEM-02 — partial four-site observation-mask reversibility"
     }
    ],
-   "proofsAdded": 21,
+   "proofsAdded": 20,
    "proofsChanged": 0,
    "modules": [
     "Phil.Surface.GrammarV1.SourceNestedProductElimination"
@@ -798,80 +794,6 @@
     {
      "sha": "2f577e9651",
      "subject": "FSEM-02: borrowed endpoint prefix gates precede payload transfer"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "commits": 8,
-   "merges": 6,
-   "streams": [
-    {
-     "name": "FSEM-02",
-     "about": "formal semantics: protocols and transfer",
-     "n": 8
-    }
-   ],
-   "programs": [],
-   "programsRemoved": 0,
-   "notes": [
-    {
-     "path": "docs/phase-1/formal-semantics-source-ping-post-repair-four-site-bounce-fsem02-v1.md",
-     "title": "FSEM-02 — four-site post-repair recontamination with one relapse"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-source-ping-post-repair-triple-reinjection-fsem02-v1.md",
-     "title": "FSEM-02 — triple post-repair fault reinjection and six-order restoration"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-source-ping-post-repair-paired-reinjection-fsem02-v1.md",
-     "title": "FSEM-02 — paired post-repair fault reinjection and two-order restoration"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-source-ping-post-repair-reinjection-fsem02-v1.md",
-     "title": "FSEM-02 — post-repair single-site fault reinjection and replay"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-source-ping-four-fault-repair-order-confluence-fsem02-v1.md",
-     "title": "FSEM-02 — all four-site repair orders preserve refusal and replay"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-source-ping-adaptive-dual-head-dual-resource-ladder-fsem02-v1.md",
-     "title": "FSEM-02 — dual projected-head / dual linear-resource four-fault ladder"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-source-ping-adaptive-dual-head-resource-ladder-fsem02-v1.md",
-     "title": "FSEM-02 — dual projected-head / independent resource fault ladder"
-    },
-    {
-     "path": "docs/phase-1/surface-parser-record-data-requirements-recursive-grouping-v1.md",
-     "title": "Record/data optional generic-requirements recursive grouping v1"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-source-ping-adaptive-cross-peer-head-resource-shape-retry-fsem02-v1.md",
-     "title": "FSEM-02 — adaptive cross-peer head/resource-shape diagnostic precedence"
-    }
-   ],
-   "proofsAdded": 15,
-   "proofsChanged": 24,
-   "modules": [],
-   "grammar": [],
-   "headlines": [
-    {
-     "sha": "fd8a72ec45",
-     "subject": "FSEM-02: four-site post-repair recontamination with first-site relapse (bounded)"
-    },
-    {
-     "sha": "ae7ce00bc7",
-     "subject": "Merged: rocq refinement / record data tagged admission"
-    },
-    {
-     "sha": "e6b4deabb5",
-     "subject": "Merged: rocq refinement / recursive grouping implementation admission"
-    },
-    {
-     "sha": "bb95038f39",
-     "subject": "FSEM-02: triple post-repair reinjection and six-order restoration (bounded)"
     }
    ]
   }
