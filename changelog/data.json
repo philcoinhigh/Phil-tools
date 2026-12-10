@@ -3,7 +3,7 @@
   "commit": "f68ce827ec",
   "date": "2026-12-08"
  },
- "since": "2026-11-18",
+ "since": "2026-11-19",
  "days": [
   {
    "date": "2026-12-08",
@@ -693,107 +693,6 @@
     {
      "sha": "62a1529f95",
      "subject": "Merged: rocq refinement / record data derived observables"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-18",
-   "commits": 13,
-   "merges": 7,
-   "streams": [
-    {
-     "name": "FSEM-02",
-     "about": "formal semantics: protocols and transfer",
-     "n": 10
-    },
-    {
-     "name": "FSEM-01",
-     "about": "formal semantics: values, ownership and loops",
-     "n": 1
-    }
-   ],
-   "programs": [],
-   "programsRemoved": 0,
-   "notes": [
-    {
-     "path": "docs/phase-1/formal-semantics-loaned-occupied-receiver-fsem02-v1.md",
-     "title": "FSEM-02: loaned occupied receiver refuses restricted Linear transfer"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-borrowed-endpoint-prefix-fsem02-v1.md",
-     "title": "FSEM-02: exact borrowed endpoint-prefix refusal before restricted payload transfer"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-borrowed-sender-transfer-fsem02-v1.md",
-     "title": "FSEM-02: outstanding shared loan blocks restricted sender payload transfer"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-cross-mode-receiver-collision-fsem02-v1.md",
-     "title": "FSEM-02: cross-mode receiver name exclusivity in restricted transfer"
-    },
-    {
-     "path": "docs/phase-1/p8-h8-scalar-order-v1.md",
-     "title": "P8-H8 — pure Unicode scalar canonicality and lexicographic order"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-typed-sender-resource-priority-fsem02-v1.md",
-     "title": "FSEM-02: typed sender resource before receiver-slot collision"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-binder-resource-atomicity-fsem02-v1.md",
-     "title": "FSEM-02: protocol binder versus restricted resource atomicity"
-    },
-    {
-     "path": "docs/phase-1/p8-h7-typed-application-inverse-v1.md",
-     "title": "P8-H7 — pure typed application inversion, not native or release authority"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-projected-head-binder-priority-fsem02-v1.md",
-     "title": "FSEM-02: projected session-head diagnostics before external protocol binder"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-dual-authority-error-priority-fsem02-v1.md",
-     "title": "FSEM-02: simultaneous source, activation-owner and protocol-binder diagnostic priority"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-nested-product-data05c-fsem01-v1.md",
-     "title": "FSEM-01 DATA-05C — source-owned two-level nested product admission"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-dual-binder-disjoint-authority-fsem02-v1.md",
-     "title": "FSEM-02: joint sender/receiver semantic-identity separation"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-sender-activation-identity-gate-fsem02-v1.md",
-     "title": "FSEM-02: checked sender/activation owner identity gate"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-restricted-receiver-binder-gate-fsem02-v1.md",
-     "title": "FSEM-02 — exact restricted receiver-binder correspondence gate"
-    }
-   ],
-   "proofsAdded": 20,
-   "proofsChanged": 0,
-   "modules": [
-    "Phil.Surface.GrammarV1.SourceNestedProductElimination"
-   ],
-   "grammar": [],
-   "headlines": [
-    {
-     "sha": "e9e33acca4",
-     "subject": "FSEM-02: active loan cannot hide occupied receiver name"
-    },
-    {
-     "sha": "4d0e08bad6",
-     "subject": "FSEM-01 DATA-05C: source-owned bounded nested product Surface adapter"
-    },
-    {
-     "sha": "76cad152be",
-     "subject": "Merged: rocq refinement / certified admission fibers"
-    },
-    {
-     "sha": "2f577e9651",
-     "subject": "FSEM-02: borrowed endpoint prefix gates precede payload transfer"
     }
    ]
   }
