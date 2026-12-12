@@ -2,8 +2,10 @@ The Glorious Glasgow Haskell Compilation System, version 9.10.3.20261206
 Downloading the latest package lists from:
 - hackage.haskell.org
 - phil-ci-hackage-direct
-Package list of hackage.haskell.org is up to date.
-The index-state is set to 2026-12-08T04:12:24Z.
+Package list of hackage.haskell.org has been updated.
+The index-state is set to 2026-12-12T06:09:39Z.
+To revert to previous state run:
+    cabal v2-update 'hackage.haskell.org,2026-12-12T03:35:37Z'
 Resolving dependencies...
 Build profile: -w ghc-9.10.3.20261206 -O1
 In order, the following will be built (use -v for more details):
@@ -27,10 +29,6 @@ Starting     cryptohash-sha256-0.11.102.1 (lib)
 Building     cryptohash-sha256-0.11.102.1 (lib)
 Downloaded   primitive-0.9.1.0
 Downloading  integer-logarithms-1.0.5
-Starting     parser-combinators-1.4.0 (lib)
-Building     parser-combinators-1.4.0 (lib)
-Installing   cryptohash-sha256-0.11.102.1 (lib)
-Completed    cryptohash-sha256-0.11.102.1 (lib)
 Downloaded   integer-logarithms-1.0.5
 Downloading  hashable-1.5.1.0
 Starting     integer-logarithms-1.0.5 (lib)
@@ -43,17 +41,21 @@ Downloaded   case-insensitive-1.2.2.0
 Downloading  scientific-0.3.10.0
 Downloaded   scientific-0.3.10.0
 Downloading  megaparsec-9.8.3
-Configuring library 'architecture-revision-construction-kernel' for phil-core-0.0.1.0...
+Starting     parser-combinators-1.4.0 (lib)
+Building     parser-combinators-1.4.0 (lib)
 Downloaded   megaparsec-9.8.3
+Installing   cryptohash-sha256-0.11.102.1 (lib)
+Completed    cryptohash-sha256-0.11.102.1 (lib)
+Installing   integer-logarithms-1.0.5 (lib)
+Completed    integer-logarithms-1.0.5 (lib)
+Configuring library 'architecture-revision-construction-kernel' for phil-core-0.0.1.0...
 Preprocessing library 'architecture-revision-construction-kernel' for phil-core-0.0.1.0...
 Building library 'architecture-revision-construction-kernel' for phil-core-0.0.1.0...
 [1 of 1] Compiling ArchitectureRevisionConstructionKernel ( generated/ArchitectureRevisionConstructionKernel.hs, dist-newstyle/build/wasm32-wasi/ghc-9.10.3.20261206/phil-core-0.0.1.0/l/architecture-revision-construction-kernel/build/architecture-revision-construction-kernel/ArchitectureRevisionConstructionKernel.o, dist-newstyle/build/wasm32-wasi/ghc-9.10.3.20261206/phil-core-0.0.1.0/l/architecture-revision-construction-kernel/build/architecture-revision-construction-kernel/ArchitectureRevisionConstructionKernel.dyn_o )
-Installing   parser-combinators-1.4.0 (lib)
-Completed    parser-combinators-1.4.0 (lib)
 Starting     primitive-0.9.1.0 (lib)
 Building     primitive-0.9.1.0 (lib)
-Installing   integer-logarithms-1.0.5 (lib)
-Completed    integer-logarithms-1.0.5 (lib)
+Installing   parser-combinators-1.4.0 (lib)
+Completed    parser-combinators-1.4.0 (lib)
 Installing   hashable-1.5.1.0 (lib)
 Completed    hashable-1.5.1.0 (lib)
 Starting     case-insensitive-1.2.2.0 (lib)
