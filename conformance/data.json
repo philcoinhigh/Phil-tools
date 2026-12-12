@@ -1,10 +1,10 @@
 {
  "phil": {
-  "commit": "f68ce827ec",
-  "date": "2026-12-08",
-  "subject": "Merge pull request #2080 from abiggerhammer/arith/n1-a-closed-u32-r2"
+  "commit": "85aab1a376",
+  "date": "2026-12-11",
+  "subject": "Merge pull request #1996 from abiggerhammer/phase-2/s00-l0-e1-source"
  },
- "files": 447,
+ "files": 449,
  "grammar": {
   "accept": {
    "files": 28,
@@ -584,6 +584,15 @@
    "grammar": false,
    "files": 6,
    "agree": 4,
+   "parsedOnly": 2,
+   "missed": 0
+  },
+  {
+   "name": "test/phase2/s00/fixtures",
+   "expect": "none",
+   "grammar": false,
+   "files": 2,
+   "agree": 0,
    "parsedOnly": 2,
    "missed": 0
   }

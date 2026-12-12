@@ -238,5 +238,13 @@
   "total": 2756,
   "compared": 1626,
   "findings": 3
+ },
+ {
+  "day": "2026-12-12",
+  "commit": "85aab1a376",
+  "seed": 20261212,
+  "total": 1411,
+  "compared": 819,
+  "findings": 4
  }
 ]
