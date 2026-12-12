@@ -7,11 +7,11 @@ Phil's module did not compile for Solana as it stands:
 fatal error: error in backend: Unsupported dynamic stack allocation
 PLEASE submit a bug report to https://github.com/llvm/llvm-project/issues/ and include the crash backtrace, preprocessed source, and associated run script.
 Stack dump:
-0.	Program arguments: /home/runner/.cache/solana/v1.57/platform-tools/llvm/bin/clang -O2 -target sbf -fPIC -Wno-override-module -c /tmp/tmp.7EC3BpSqeV/phil.ll -o /tmp/tmp.7EC3BpSqeV/phil.o
+0.	Program arguments: /home/runner/.cache/solana/v1.57/platform-tools/llvm/bin/clang -O2 -target sbf -fPIC -Wno-override-module -c /tmp/tmp.hGyzKSqUK8/phil.ll -o /tmp/tmp.hGyzKSqUK8/phil.o
 1.	Code generation
 moved 11 stack slots to the top of their functions
 stack slots moved to function tops: true
--rwxr-xr-x 1 runner runner 34192 Dec 11 08:20 burn/out/phil_burn.so
+-rwxr-xr-x 1 runner runner 34192 Dec 12 08:05 burn/out/phil_burn.so
 undefined symbols (these must all be Solana's own calls):
      0: 0000000000000000     0 NOTYPE  LOCAL  DEFAULT   UND 
      9: 0000000000000000     0 NOTYPE  GLOBAL DEFAULT   UND sol_log_
@@ -34,9 +34,44 @@ ok   the sender was paid the pot, less the network fee
 ok   the vault kept only its reserve and counted the burn 
 ok   the pot cannot be taken twice 
 {"ok":true,"openUnits":4508,"burnUnits":8417}
-devnet wallet QjySo3L33gPqJsBcEjx4pchjkmtN9DoMeyQrx1W5TnA holds 15.66058501 SOL
+devnet wallet QjySo3L33gPqJsBcEjx4pchjkmtN9DoMeyQrx1W5TnA holds 15.650984735 SOL
 program HnBrhasgMUQU9fUrQHsKnPdxSzLCHXvSzwEviYfn2ecq is deployed and unchanged
-demo: sent 0.01 SOL of stand-in fees, burned 1000000 coins, paid 0.01 SOL; burn 40
-higher.fun devnet proof: last run 2026-12-05, skipping
-https://github.com/philcoinhigh/Phil-tools/actions/runs/48744014672
+demo: sent 0.01 SOL of stand-in fees, burned 1000000 coins, paid 0.01 SOL; burn 41
+--- higher.fun devnet: a coin whose creator is a burn vault ---
+higher.fun devnet proof: starting
+ok   Raydium's SDK is loaded
+ok   open the vault and fund its creator address: 2NfSoJbFJsrjAjmxsKAPxiP1BCyc75Qy5Mb8jtoh5mW4ct57Bz1NLR5RKUYpFYnm8oJxDX5nCXDSuwU9QZrtFUpG
+ok   launch the coin with the vault's address as creator: 2oPQS3EgV5GFTsrxVK2VGJfhGgS2uoBmR2ugCeXRZqqTBFj4bvjqFtyzEBnEZP7XmjQY9xsZBYLw9oehi554RF8
+ok   LaunchLab records the vault's address as the coin's creator: BHqNjDqMiphthvmHoTKoATA5EmwugbwegRpxcSYx78g4
+ok   buy 0.15 SOL of the coin: 3Pk9eH3knsj1fDwwos1xwHe9D89ffuXZqD2CKS8hj5mMKdCVribQkqg8W65w56cZqsf5DwrUYpsewARbSvZLp6YD
+ok   creator fees waiting in LaunchLab's vault for that address: 375000 lamports
+ok   fund a stranger: 2XCtRJGD1xZseP9B72nkedmDskqzU5s8VdMiL27xxWt1yR6mZXUiGuSNiH33g9i1woEmkixFsyfe9ZT7dmq2JqGp
+ok   roll the creator fees into the vault, sent by a stranger: 4igdjUJqtet55XkwEaWm3mTWkZyLqXxcuMm79nDWk5SnXUaqtQBHxvzLn6j375mhweqrd1RktrjuXAFLjgFdeXro
+ok   every lamport of the creator fees is in the vault: 375000
+ok   burn a million coins and take the pot: 2yqWbKu49v2hcrtZKukKkc6ffJRV3nX9RTwVNYeo9wKjCAxoVAd113tbrMJarDKYnoZvcVYZeRY1gcydpJ8KSSs7
+ok   1000000 coins burned for a pot of 375000 lamports, all of it creator fees
+{
+ "ok": true,
+ "day": "2026-12-12",
+ "network": "devnet",
+ "program": "HnBrhasgMUQU9fUrQHsKnPdxSzLCHXvSzwEviYfn2ecq",
+ "launchlab": "DRay6fNdQ5J82H7xV6uq2aV3mNrUZ1J4PgSKsWgptcm6",
+ "platform": "5YMKfjGk6sigE6baKyGGCHDQjJTEHHVLSF3cXNvLKKfJ",
+ "vault": "C32U4TSE8R2546M69FPihsmCVMvWhwHtHDdeEd9kYY2j",
+ "creator": "BHqNjDqMiphthvmHoTKoATA5EmwugbwegRpxcSYx78g4",
+ "mint": "ES19zmbJ1VLWQ1A9TfTbuaHA4bAqhNHLqm3nQofovciP",
+ "pool": "HWMmMYDHZvsGP8cZmH45HWnVoqgggcY1R68jN95DFNy8",
+ "boughtLamports": "150000000",
+ "feeLamports": "375000",
+ "potLamports": "375000",
+ "burnedUnits": "1000000000000",
+ "signatures": {
+  "opened": "2NfSoJbFJsrjAjmxsKAPxiP1BCyc75Qy5Mb8jtoh5mW4ct57Bz1NLR5RKUYpFYnm8oJxDX5nCXDSuwU9QZrtFUpG",
+  "launched": "2oPQS3EgV5GFTsrxVK2VGJfhGgS2uoBmR2ugCeXRZqqTBFj4bvjqFtyzEBnEZP7XmjQY9xsZBYLw9oehi554RF8",
+  "bought": "3Pk9eH3knsj1fDwwos1xwHe9D89ffuXZqD2CKS8hj5mMKdCVribQkqg8W65w56cZqsf5DwrUYpsewARbSvZLp6YD",
+  "rolled": "4igdjUJqtet55XkwEaWm3mTWkZyLqXxcuMm79nDWk5SnXUaqtQBHxvzLn6j375mhweqrd1RktrjuXAFLjgFdeXro",
+  "burned": "2yqWbKu49v2hcrtZKukKkc6ffJRV3nX9RTwVNYeo9wKjCAxoVAd113tbrMJarDKYnoZvcVYZeRY1gcydpJ8KSSs7"
+ }
+}
+https://github.com/philcoinhigh/Phil-tools/actions/runs/48950428207
 nightly chain: asked for giveaway.yml
