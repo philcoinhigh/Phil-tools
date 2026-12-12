@@ -7,7 +7,7 @@ Installed platform-tools v1.57 at /home/runner/.cache/solana/v1.57/platform-tool
 warning: This `cargo-build-sbf` was installed with the Solana CLI. Install the latest version with `cargo install cargo-build-sbf`, then either delete or rename `/home/runner/.local/share/solana/install/active_release/bin/cargo-build-sbf`, or place `/home/runner/.cargo/bin` before `/home/runner/.local/share/solana/install/active_release/bin` in your PATH.
 LLVM: /home/runner/.cache/solana/v1.57/platform-tools/llvm/bin
 clang version 22.1.2-rust-dev (https://github.com/anza-xyz/llvm-project.git a4135d044fb7a19f2b7e7d04d0373cd2ba190e6e)
--rwxr-xr-x 1 runner runner 2160 Dec 11 08:19 onchain/out/phil_first.so
+-rwxr-xr-x 1 runner runner 2160 Dec 12 08:03 onchain/out/phil_first.so
 
 onchain/out/phil_first.so:	file format elf64-sbf
 
@@ -33,11 +33,11 @@ Disassembly of section .text:
 00000000000001a0 <phil_main>:
      1a0:      	mov64 r0, 0x2a
      1a8:      	exit
-program 4evxuwRd6dPobgr6s2qEFrRxsiJah8hwpyZ7HC8fXdLB: owner BPFLoaderUpgradeab1e11111111111111111111111, executable true, 36 bytes; payer FfxpZShYVjvkqcejQyfpfXXmT8HC1oBYyrQy9hQNsrEN has 500000000000000000 lamports
+program 4evxuwRd6dPobgr6s2qEFrRxsiJah8hwpyZ7HC8fXdLB: owner BPFLoaderUpgradeab1e11111111111111111111111, executable true, 36 bytes; payer 8wqxPhJK1cK7G42Yjr8hoLXLMDcKEU5EXPzaD2hbvH8P has 500000000000000000 lamports
 wallet-free call, local: {"ok":true,"returned":42,"units":217,"error":null}
-devnet wallet QjySo3L33gPqJsBcEjx4pchjkmtN9DoMeyQrx1W5TnA holds 15.66059001 SOL
+devnet wallet QjySo3L33gPqJsBcEjx4pchjkmtN9DoMeyQrx1W5TnA holds 15.650989735 SOL
 program 4evxuwRd6dPobgr6s2qEFrRxsiJah8hwpyZ7HC8fXdLB is deployed and unchanged
-program 4evxuwRd6dPobgr6s2qEFrRxsiJah8hwpyZ7HC8fXdLB: owner BPFLoaderUpgradeab1e11111111111111111111111, executable true, 36 bytes; payer QjySo3L33gPqJsBcEjx4pchjkmtN9DoMeyQrx1W5TnA has 15660590010 lamports
+program 4evxuwRd6dPobgr6s2qEFrRxsiJah8hwpyZ7HC8fXdLB: owner BPFLoaderUpgradeab1e11111111111111111111111, executable true, 36 bytes; payer QjySo3L33gPqJsBcEjx4pchjkmtN9DoMeyQrx1W5TnA has 15650989735 lamports
 wallet-free call, devnet: {"ok":true,"returned":42,"units":217,"cors":"https://philcoinhigh.github.io","error":null}
-https://github.com/philcoinhigh/Phil-tools/actions/runs/48743752619
+https://github.com/philcoinhigh/Phil-tools/actions/runs/48950241558
 nightly chain: asked for burn.yml
