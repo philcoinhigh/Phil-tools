@@ -3,7 +3,7 @@
   "commit": "85aab1a376",
   "date": "2026-12-11"
  },
- "since": "2026-11-21",
+ "since": "2026-11-22",
  "days": [
   {
    "date": "2026-12-11",
@@ -394,74 +394,6 @@
     {
      "sha": "576a3bd31b",
      "subject": "Merged: rocq refinement / replay path classifier"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "commits": 4,
-   "merges": 12,
-   "streams": [
-    {
-     "name": "FSEM-02",
-     "about": "formal semantics: protocols and transfer",
-     "n": 4
-    }
-   ],
-   "programs": [
-    {
-     "suite": "fsem02-two-step-source-chain-v1",
-     "accepted": 1,
-     "rejected": 2
-    }
-   ],
-   "programsRemoved": 0,
-   "notes": [
-    {
-     "path": "docs/phase-2/mhb-atc-w3-deletion-push-selector-positive-control-plan.md",
-     "title": "W3 branch-deletion push-filter positive control: disposable-repository protocol"
-    },
-    {
-     "path": "docs/phase-2/mhb-atc-w3-trigger-isolation-assurance-case.md",
-     "title": "W3 disposable-ref trigger isolation: scoped assurance case"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-two-step-source-binder-chain-fsem02-v1.md",
-     "title": "FSEM-02: source-derived two-step binder-chain replay (bounded v1)"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-successor-occupied-native-frame-fsem02-v1.md",
-     "title": "FSEM-02: native two-step occupied-successor rejection frame"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-two-step-native-spectator-loan-frame-fsem02-v1.md",
-     "title": "FSEM-02: native two-step spectator / borrowed-loan frame"
-    },
-    {
-     "path": "docs/phase-1/formal-semantics-two-step-native-core-trace-fsem02-v1.md",
-     "title": "FSEM-02: native Core two-step protocol trace and conditional model frame"
-    }
-   ],
-   "proofsAdded": 12,
-   "proofsChanged": 0,
-   "modules": [],
-   "grammar": [],
-   "headlines": [
-    {
-     "sha": "9580ad7cd0",
-     "subject": "FSEM-02: complete-source two-step lexical binder chain and native Core replay"
-    },
-    {
-     "sha": "092db87498",
-     "subject": "Merged: rocq refinement / observation admission replay"
-    },
-    {
-     "sha": "2cc03bb30c",
-     "subject": "Merged: rocq refinement / certificate fiber partition laws"
-    },
-    {
-     "sha": "2f6824504a",
-     "subject": "Merged: rocq refinement / observation certificate coherence"
     }
    ]
   }
