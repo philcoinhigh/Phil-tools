@@ -1,13 +1,13 @@
 {
- "day": "2026-12-12",
+ "day": "2026-12-13",
  "philCommit": "85aab1a3764b8665be5358fa19784bed8bb2d31e",
  "solana": "solana-cli 4.4.2 (src:1def29ed; feat:9fd5a0b5, client:Agave)",
  "programBytes": 2160,
- "programSha256": "2539c6c6ef793de7da88bad40f8b35292d9dfe16d3aaf466513973ca24b38686",
+ "programSha256": "dd77e9422a73db085ccb38db8298475e735cd2584638114a562ee4bf7cde3207",
  "local": {
   "ok": true,
   "run": {
-   "signature": "59SVpQyXtzn78ht1eVFhU8V4misV5euhtrurT9hukp2tmwLvuBjA9z8PvdAP5nMp4EkhNJu1TBqEFxRZ9N8WBYMW",
+   "signature": "3nhnhjjFu4eQKeT7mMbYEAcT71ywsP3EQkfGf8KdDidqnEdbxn8c9PvB5kUb7JyQkJL8FMRxXiVqgjYWLU1B7waj",
    "slot": 10,
    "returned": 42,
    "unitsConsumed": 217,
@@ -21,7 +21,7 @@
   }
  },
  "devnet": {
-  "ok": true,
+  "ok": false,
   "programId": "4evxuwRd6dPobgr6s2qEFrRxsiJah8hwpyZ7HC8fXdLB",
   "wallet": "QjySo3L33gPqJsBcEjx4pchjkmtN9DoMeyQrx1W5TnA",
   "run": {
