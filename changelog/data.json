@@ -3,7 +3,7 @@
   "commit": "85aab1a376",
   "date": "2026-12-11"
  },
- "since": "2026-11-23",
+ "since": "2026-11-25",
  "days": [
   {
    "date": "2026-12-11",
@@ -263,87 +263,6 @@
     {
      "sha": "43eb5c1bad",
      "subject": "Merged: rocq refinement / replay path cache batch validation"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-24",
-   "commits": 1,
-   "merges": 6,
-   "streams": [],
-   "programs": [],
-   "programsRemoved": 0,
-   "notes": [
-    {
-     "path": "docs/phase-1/formal-semantics-doubleping-origin-candidate-fsem03-v1.md",
-     "title": "FSEM-03 DoublePing origin candidate"
-    }
-   ],
-   "proofsAdded": 5,
-   "proofsChanged": 0,
-   "modules": [
-    "Phil.Surface.GrammarV1.DoublePingOrigin"
-   ],
-   "grammar": [],
-   "headlines": [
-    {
-     "sha": "0ff22e8315",
-     "subject": "Merged: rocq refinement / replay path classifier value rows"
-    },
-    {
-     "sha": "adbeb57b69",
-     "subject": "Merged: rocq refinement / replay path classifier value comparison"
-    },
-    {
-     "sha": "706baf0263",
-     "subject": "Merged: docs / w3 private http diagnostics"
-    },
-    {
-     "sha": "cf19af6c49",
-     "subject": "Merged: rocq refinement / replay path direct comparison"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-23",
-   "commits": 3,
-   "merges": 6,
-   "streams": [
-    {
-     "name": "FSEM-02",
-     "about": "formal semantics: protocols and transfer",
-     "n": 1
-    }
-   ],
-   "programs": [
-    {
-     "suite": "fsem02-two-step-source-chain-v1",
-     "accepted": 0,
-     "rejected": 6
-    }
-   ],
-   "programsRemoved": 0,
-   "notes": [],
-   "proofsAdded": 6,
-   "proofsChanged": 3,
-   "modules": [],
-   "grammar": [],
-   "headlines": [
-    {
-     "sha": "1b9de19c3e",
-     "subject": "FSEM-02: Check DoublePing Send endpoint projection"
-    },
-    {
-     "sha": "2fc0c4abe9",
-     "subject": "Merged: rocq refinement / replay path two probe classifier"
-    },
-    {
-     "sha": "72181a3b3a",
-     "subject": "Merged: rocq refinement / replay path classifier extensionality"
-    },
-    {
-     "sha": "66825dccbc",
-     "subject": "Merged: rocq refinement / replay path classifier fibers"
     }
    ]
   }
