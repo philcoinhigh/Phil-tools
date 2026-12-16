@@ -8,11 +8,11 @@
   "selftest": {
     "ok": true,
     "openUnits": 4955,
-    "spendUnits": 610040,
+    "spendUnits": 543544,
     "tokenUnits": 613760,
-    "cancelUnits": 543335,
+    "cancelUnits": 609537,
     "finishUnits": 4467,
-    "hashSteps": 2295
+    "hashSteps": 2040
   },
   "deployedOn": "2026-11-17"
 }
