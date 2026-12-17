@@ -3,7 +3,7 @@
   "commit": "85aab1a376",
   "date": "2026-12-11"
  },
- "since": "2026-11-25",
+ "since": "2026-11-26",
  "days": [
   {
    "date": "2026-12-11",
@@ -225,44 +225,6 @@
     {
      "sha": "b0fb9ff506",
      "subject": "Merged: rocq refinement / replay path cache batch indexed deletion"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-25",
-   "commits": 1,
-   "merges": 8,
-   "streams": [],
-   "programs": [],
-   "programsRemoved": 0,
-   "notes": [
-    {
-     "path": "docs/phase-1/fsem05-steveget-qualified-source-event-v1.md",
-     "title": "FSEM-05 selected SteveGet qualified original-source event semantics — proposed v1"
-    }
-   ],
-   "proofsAdded": 8,
-   "proofsChanged": 0,
-   "modules": [
-    "Phil.Surface.SelectedSteveGetExecution"
-   ],
-   "grammar": [],
-   "headlines": [
-    {
-     "sha": "e23886cc43",
-     "subject": "Merged: rocq refinement / replay path cache batch indexed diagnostic"
-    },
-    {
-     "sha": "ce51fd74ac",
-     "subject": "Merged: rocq refinement / replay path cache batch first invalid"
-    },
-    {
-     "sha": "fe4603755b",
-     "subject": "Merged: funding"
-    },
-    {
-     "sha": "43eb5c1bad",
-     "subject": "Merged: rocq refinement / replay path cache batch validation"
     }
    ]
   }
