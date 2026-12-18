@@ -3,7 +3,7 @@
   "commit": "85aab1a376",
   "date": "2026-12-11"
  },
- "since": "2026-11-26",
+ "since": "2026-11-27",
  "days": [
   {
    "date": "2026-12-11",
@@ -187,44 +187,6 @@
     {
      "sha": "4a0311b734",
      "subject": "Merged: rocq refinement / replay path cache batch indexed comparison"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-26",
-   "commits": 1,
-   "merges": 7,
-   "streams": [],
-   "programs": [],
-   "programsRemoved": 0,
-   "notes": [
-    {
-     "path": "docs/phase-1/fsem06-steveget-core-payload-execution-v1.md",
-     "title": "FSEM-06 selected SteveGet Core/payload reference semantics — proposed"
-    }
-   ],
-   "proofsAdded": 7,
-   "proofsChanged": 0,
-   "modules": [
-    "Phil.Compiler.SelectedSteveGetCoreExecution"
-   ],
-   "grammar": [],
-   "headlines": [
-    {
-     "sha": "e8fc73d066",
-     "subject": "Merged: rocq refinement / replay path cache batch indexed refresh"
-    },
-    {
-     "sha": "8d94454f78",
-     "subject": "Merged: rocq refinement / replay path cache batch indexed splice"
-    },
-    {
-     "sha": "f3b896d25f",
-     "subject": "Merged: docs / liberapay funding"
-    },
-    {
-     "sha": "b0fb9ff506",
-     "subject": "Merged: rocq refinement / replay path cache batch indexed deletion"
     }
    ]
   }
