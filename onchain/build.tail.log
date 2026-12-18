@@ -3,11 +3,10 @@ solana-cli 4.4.2 (src:1def29ed; feat:9fd5a0b5, client:Agave)
 Fetching Solana's compiler toolchain
 warning: This `cargo-build-sbf` was installed with the Solana CLI. Install the latest version with `cargo install cargo-build-sbf`, then either delete or rename `/home/runner/.local/share/solana/install/active_release/bin/cargo-build-sbf`, or place `/home/runner/.cargo/bin` before `/home/runner/.local/share/solana/install/active_release/bin` in your PATH.
 Downloading platform-tools v1.57
-Installed platform-tools v1.57 at /home/runner/.cache/solana/v1.57/platform-tools
-warning: This `cargo-build-sbf` was installed with the Solana CLI. Install the latest version with `cargo install cargo-build-sbf`, then either delete or rename `/home/runner/.local/share/solana/install/active_release/bin/cargo-build-sbf`, or place `/home/runner/.cargo/bin` before `/home/runner/.local/share/solana/install/active_release/bin` in your PATH.
-LLVM: /home/runner/.cache/solana/v1.57/platform-tools/llvm/bin
-clang version 22.1.2-rust-dev (https://github.com/anza-xyz/llvm-project.git a4135d044fb7a19f2b7e7d04d0373cd2ba190e6e)
--rwxr-xr-x 1 runner runner 2160 Dec 17 13:30 onchain/out/phil_first.so
+[2026-12-18T13:02:12.703143918Z ERROR cargo_build_sbf::toolchain] Failed to install platform-tools: Failed to parse Github response: error decoding response body
+LLVM: /home/runner/.cache/solana/manual/llvm/bin
+clang version 22.1.2-rust-dev (https://github.com/anza-xyz/llvm-project.git f8f60e993e4e92537132aca3af5af9cc761c78d9)
+-rwxr-xr-x 1 runner runner 2160 Dec 18 13:03 onchain/out/phil_first.so
 
 onchain/out/phil_first.so:	file format elf64-sbf
 
@@ -33,11 +32,15 @@ Disassembly of section .text:
 00000000000001a0 <phil_main>:
      1a0:      	mov64 r0, 0x2a
      1a8:      	exit
-program 4evxuwRd6dPobgr6s2qEFrRxsiJah8hwpyZ7HC8fXdLB: owner BPFLoaderUpgradeab1e11111111111111111111111, executable true, 36 bytes; payer Cc16JtYwk1tnDkkL2nM762TjhSfaGVRV2LE2agoZGXyj has 500000000000000000 lamports
+program 4evxuwRd6dPobgr6s2qEFrRxsiJah8hwpyZ7HC8fXdLB: owner BPFLoaderUpgradeab1e11111111111111111111111, executable true, 36 bytes; payer BQXaJRa6B9YdVuLyvifnr9QXfBfb1MyFx5UEBBrf4UV4 has 500000000000000000 lamports
 wallet-free call, local: {"ok":true,"returned":42,"units":217,"error":null}
-devnet wallet QjySo3L33gPqJsBcEjx4pchjkmtN9DoMeyQrx1W5TnA holds 15.42438461 SOL
-program 4evxuwRd6dPobgr6s2qEFrRxsiJah8hwpyZ7HC8fXdLB is deployed and unchanged
-program 4evxuwRd6dPobgr6s2qEFrRxsiJah8hwpyZ7HC8fXdLB: owner BPFLoaderUpgradeab1e11111111111111111111111, executable true, 36 bytes; payer QjySo3L33gPqJsBcEjx4pchjkmtN9DoMeyQrx1W5TnA has 15424384610 lamports
+devnet wallet QjySo3L33gPqJsBcEjx4pchjkmtN9DoMeyQrx1W5TnA holds 15.414784335 SOL
+deploying because the program changed
+Error: Deploying program failed: RPC response error -32002: Transaction simulation failed: Error processing Instruction 0: invalid account data for instruction; 3 log messages:
+  Program BPFLoaderUpgradeab1e11111111111111111111111 invoke [1]
+  Detected sbpf_version required by the executable which are not enabled
+  Program BPFLoaderUpgradeab1e11111111111111111111111 failed: invalid account data for instruction
+
 wallet-free call, devnet: {"ok":true,"returned":42,"units":217,"cors":"https://philcoinhigh.github.io","error":null}
-https://github.com/philcoinhigh/Phil-tools/actions/runs/50064354599
+https://github.com/philcoinhigh/Phil-tools/actions/runs/50300945754
 nightly chain: asked for burn.yml
