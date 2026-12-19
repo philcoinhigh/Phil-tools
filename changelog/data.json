@@ -3,7 +3,7 @@
   "commit": "85aab1a376",
   "date": "2026-12-11"
  },
- "since": "2026-11-27",
+ "since": "2026-11-28",
  "days": [
   {
    "date": "2026-12-11",
@@ -156,37 +156,6 @@
     {
      "sha": "a5faa95524",
      "subject": "Merged: rocq refinement / replay path cache batch indexed comparison replacement"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-27",
-   "commits": 0,
-   "merges": 6,
-   "streams": [],
-   "programs": [],
-   "programsRemoved": 0,
-   "notes": [],
-   "proofsAdded": 6,
-   "proofsChanged": 0,
-   "modules": [],
-   "grammar": [],
-   "headlines": [
-    {
-     "sha": "9c81a670d0",
-     "subject": "Merged: rocq refinement / replay path cache batch indexed comparison coverage"
-    },
-    {
-     "sha": "d4eecf9eb3",
-     "subject": "Merged: rocq refinement / replay path cache batch indexed comparison diagnostics"
-    },
-    {
-     "sha": "a0ef80242e",
-     "subject": "Merged: rocq refinement / replay path cache batch indexed comparison laws"
-    },
-    {
-     "sha": "4a0311b734",
-     "subject": "Merged: rocq refinement / replay path cache batch indexed comparison"
     }
    ]
   }
