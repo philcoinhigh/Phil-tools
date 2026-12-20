@@ -3,7 +3,7 @@
   "commit": "85aab1a376",
   "date": "2026-12-11"
  },
- "since": "2026-11-28",
+ "since": "2026-11-29",
  "days": [
   {
    "date": "2026-12-11",
@@ -116,46 +116,6 @@
     {
      "sha": "5b9d9ddd37",
      "subject": "Merged: infra / r01 llvm18"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-28",
-   "commits": 0,
-   "merges": 5,
-   "streams": [],
-   "programs": [],
-   "programsRemoved": 0,
-   "notes": [
-    {
-     "path": "docs/phase-1/steveget-scope-routing-v1.md",
-     "title": "SteveGet scope routing v1"
-    },
-    {
-     "path": "docs/phase-1/p9-g3-selected-execution-contract-v1.md",
-     "title": "P9-G3 selected execution: scratch applicability contract"
-    }
-   ],
-   "proofsAdded": 4,
-   "proofsChanged": 0,
-   "modules": [],
-   "grammar": [],
-   "headlines": [
-    {
-     "sha": "e66a8fbf14",
-     "subject": "Merged: infra / steveget scope routing"
-    },
-    {
-     "sha": "27e0a30b7f",
-     "subject": "Merged: p9 evidence / g3 selected trace refinement 20261128"
-    },
-    {
-     "sha": "27cf9653d6",
-     "subject": "Merged: rocq refinement / replay path cache batch indexed comparison deletion"
-    },
-    {
-     "sha": "a5faa95524",
-     "subject": "Merged: rocq refinement / replay path cache batch indexed comparison replacement"
     }
    ]
   }
