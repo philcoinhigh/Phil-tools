@@ -3,19 +3,19 @@
   "commit": "85aab1a376",
   "date": "2026-12-11"
  },
- "seed": 20261220,
- "seconds": 1095,
+ "seed": 20261221,
+ "seconds": 395,
  "tried": {
-  "scalar": 984,
-  "mutated": 655,
+  "scalar": 348,
+  "mutated": 232,
   "stress": 47,
-  "total": 1686
+  "total": 627
  },
- "accepted": 767,
- "refused": 821,
- "refusalKinds": 24,
- "compared": 984,
- "simCompared": 733,
+ "accepted": 258,
+ "refused": 297,
+ "refusalKinds": 13,
+ "compared": 348,
+ "simCompared": 248,
  "findings": {
   "crash": 1,
   "hang": 1,
