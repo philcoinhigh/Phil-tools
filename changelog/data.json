@@ -1,10 +1,60 @@
 {
  "phil": {
-  "commit": "85aab1a376",
-  "date": "2026-12-11"
+  "commit": "45cd3309d7",
+  "date": "2026-12-22"
  },
- "since": "2026-11-30",
+ "since": "2026-12-01",
  "days": [
+  {
+   "date": "2026-12-22",
+   "commits": 0,
+   "merges": 4,
+   "streams": [],
+   "programs": [],
+   "programsRemoved": 0,
+   "notes": [],
+   "proofsAdded": 0,
+   "proofsChanged": 0,
+   "modules": [],
+   "grammar": [],
+   "headlines": [
+    {
+     "sha": "45cd3309d7",
+     "subject": "Merged: admitted / atc 2091 impl audit 993382d58380479bebefcdf925690676d78dbf09"
+    },
+    {
+     "sha": "888e011cbc",
+     "subject": "Merged: infra / enable impl audit fork intake"
+    },
+    {
+     "sha": "013514df0f",
+     "subject": "Merged: infra / enable rocq fork intake"
+    },
+    {
+     "sha": "b47b413385",
+     "subject": "Merged: infra / amr r10 production appointment"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "commits": 0,
+   "merges": 1,
+   "streams": [],
+   "programs": [],
+   "programsRemoved": 0,
+   "notes": [],
+   "proofsAdded": 0,
+   "proofsChanged": 0,
+   "modules": [],
+   "grammar": [],
+   "headlines": [
+    {
+     "sha": "0256839522",
+     "subject": "Merged: infra / amr r9 production bridge"
+    }
+   ]
+  },
   {
    "date": "2026-12-11",
    "commits": 0,
@@ -88,34 +138,6 @@
     {
      "sha": "abf3fc91a1",
      "subject": "Merged: infra / int011 release hold"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "commits": 0,
-   "merges": 2,
-   "streams": [],
-   "programs": [],
-   "programsRemoved": 0,
-   "notes": [
-    {
-     "path": "docs/phase-2/phase-2-charter.md",
-     "title": "Phil Phase 2 — experimental engineering charter"
-    }
-   ],
-   "proofsAdded": 0,
-   "proofsChanged": 0,
-   "modules": [],
-   "grammar": [],
-   "headlines": [
-    {
-     "sha": "9fca955f01",
-     "subject": "Merged: phase 2 / kickoff charter 20261116"
-    },
-    {
-     "sha": "5b9d9ddd37",
-     "subject": "Merged: infra / r01 llvm18"
     }
    ]
   }
@@ -388,6 +410,18 @@
   {
    "date": "2026-12-11",
    "commit": "85aab1a376",
+   "files": 449,
+   "grammar": "64/64",
+   "ranClean": 58,
+   "accepted": 70,
+   "caught": 176,
+   "rejected": 313,
+   "philcAccepts": 3,
+   "philcTried": 11
+  },
+  {
+   "date": "2026-12-22",
+   "commit": "45cd3309d7",
    "files": 449,
    "grammar": "64/64",
    "ranClean": 58,
