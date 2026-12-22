@@ -386,12 +386,22 @@
    "burned": "1000000000000",
    "supply": "952000000000000",
    "units": 8417
+  },
+  {
+   "day": "2026-12-22",
+   "time": 1797949488,
+   "fees": "36ThiZymCqvE97dsRNWb2Ys9npvdpfdy6HZqfLHrjWXpFrm7RoZNa3F2ATaTLBxWL158AVxuvLQaJKm2eshhzw9z",
+   "burn": "2QC9jZn7shsRWfdLhkRLMaZneBsETuh3Xge3CkuNErTN4BvekFK5tmzGnD12esr2sL1HnXcBVNePoBqszpknBEMp",
+   "paid": "10000000",
+   "burned": "1000000000000",
+   "supply": "951000000000000",
+   "units": 8417
   }
  ],
  "totals": {
-  "burns": 48,
-  "burned": "48000000000000",
-  "paid": "480000000",
-  "supply": "952000000000000"
+  "burns": 49,
+  "burned": "49000000000000",
+  "paid": "490000000",
+  "supply": "951000000000000"
  }
 }
