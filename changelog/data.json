@@ -1,10 +1,29 @@
 {
  "phil": {
-  "commit": "45cd3309d7",
-  "date": "2026-12-22"
+  "commit": "bb185bbd79",
+  "date": "2026-12-23"
  },
- "since": "2026-12-01",
+ "since": "2026-12-02",
  "days": [
+  {
+   "date": "2026-12-23",
+   "commits": 0,
+   "merges": 1,
+   "streams": [],
+   "programs": [],
+   "programsRemoved": 0,
+   "notes": [],
+   "proofsAdded": 0,
+   "proofsChanged": 0,
+   "modules": [],
+   "grammar": [],
+   "headlines": [
+    {
+     "sha": "bb185bbd79",
+     "subject": "Merged: admitted / atc 2093 impl audit 1817ef229279d4ab007f5adcea292ff42b804c46"
+    }
+   ]
+  },
   {
    "date": "2026-12-22",
    "commits": 0,
@@ -102,42 +121,6 @@
     {
      "sha": "f68ce827ec",
      "subject": "Merged: arith / n1 a closed u32 r2"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "commits": 0,
-   "merges": 2,
-   "streams": [],
-   "programs": [
-    {
-     "suite": "fsem01-rec02b-production-v1",
-     "accepted": 0,
-     "rejected": 1
-    }
-   ],
-   "programsRemoved": 0,
-   "notes": [
-    {
-     "path": "docs/phase-1/formal-semantics-record-production-rec02b-fsem01-v1.md",
-     "title": "REC-02B bounded production record projection"
-    }
-   ],
-   "proofsAdded": 1,
-   "proofsChanged": 0,
-   "modules": [
-    "Phil.Surface.GrammarV1.CheckedRecordProjection"
-   ],
-   "grammar": [],
-   "headlines": [
-    {
-     "sha": "e122632e64",
-     "subject": "Merged: formal semantics / fsem01 rec02b production"
-    },
-    {
-     "sha": "abf3fc91a1",
-     "subject": "Merged: infra / int011 release hold"
     }
    ]
   }
@@ -422,6 +405,18 @@
   {
    "date": "2026-12-22",
    "commit": "45cd3309d7",
+   "files": 449,
+   "grammar": "64/64",
+   "ranClean": 58,
+   "accepted": 70,
+   "caught": 176,
+   "rejected": 313,
+   "philcAccepts": 3,
+   "philcTried": 11
+  },
+  {
+   "date": "2026-12-23",
+   "commit": "bb185bbd79",
    "files": 449,
    "grammar": "64/64",
    "ranClean": 58,
