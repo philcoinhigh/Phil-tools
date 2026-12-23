@@ -398,5 +398,15 @@
   "units": 217,
   "signature": "QSVMmaWPzVVxRKCL3X2JHj4uy5AHBe9zV93eWahRKZRsQ1aqucEjUCHoh1Hx39FUc9eyberx1UQyCGRLpj5GSwq",
   "redeployed": false
+ },
+ {
+  "day": "2026-12-23",
+  "phil": "bb185bbd79",
+  "ok": false,
+  "local": true,
+  "returned": null,
+  "units": null,
+  "signature": null,
+  "redeployed": false
  }
 ]
