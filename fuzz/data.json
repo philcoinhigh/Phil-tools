@@ -3,24 +3,24 @@
   "commit": "bb185bbd79",
   "date": "2026-12-23"
  },
- "seed": 20261223,
- "seconds": 938,
+ "seed": 20261224,
+ "seconds": 1841,
  "tried": {
-  "scalar": 708,
-  "mutated": 471,
+  "scalar": 180,
+  "mutated": 119,
   "stress": 47,
-  "total": 1226
+  "total": 346
  },
- "accepted": 542,
- "refused": 581,
- "refusalKinds": 16,
- "compared": 708,
- "simCompared": 511,
+ "accepted": 144,
+ "refused": 145,
+ "refusalKinds": 14,
+ "compared": 180,
+ "simCompared": 139,
  "findings": {
   "crash": 1,
-  "hang": 2,
+  "hang": 1,
   "disagreement": 0,
   "inconsistent": 0,
-  "slow": 1
+  "slow": 2
  }
 }
