@@ -1,10 +1,33 @@
 {
  "phil": {
-  "commit": "e2e9f093c3",
-  "date": "2026-12-23"
+  "commit": "df43044246",
+  "date": "2026-12-25"
  },
- "since": "2026-12-03",
+ "since": "2026-12-04",
  "days": [
+  {
+   "date": "2026-12-25",
+   "commits": 0,
+   "merges": 2,
+   "streams": [],
+   "programs": [],
+   "programsRemoved": 0,
+   "notes": [],
+   "proofsAdded": 2,
+   "proofsChanged": 0,
+   "modules": [],
+   "grammar": [],
+   "headlines": [
+    {
+     "sha": "df43044246",
+     "subject": "Merged: atc / readable candidate summaries"
+    },
+    {
+     "sha": "c5b6edc157",
+     "subject": "Merged: rocq refinement / primitive generic kind production correspondence"
+    }
+   ]
+  },
   {
    "date": "2026-12-23",
    "commits": 0,
@@ -433,6 +456,18 @@
   {
    "date": "2026-12-23",
    "commit": "e2e9f093c3",
+   "files": 449,
+   "grammar": "64/64",
+   "ranClean": 58,
+   "accepted": 70,
+   "caught": 176,
+   "rejected": 313,
+   "philcAccepts": 3,
+   "philcTried": 11
+  },
+  {
+   "date": "2026-12-25",
+   "commit": "df43044246",
    "files": 449,
    "grammar": "64/64",
    "ranClean": 58,
