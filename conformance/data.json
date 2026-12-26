@@ -1,8 +1,8 @@
 {
  "phil": {
-  "commit": "df43044246",
-  "date": "2026-12-25",
-  "subject": "Merge pull request #2100 from abiggerhammer/atc/readable-candidate-summaries"
+  "commit": "5063804948",
+  "date": "2026-12-26",
+  "subject": "Merge pull request #2136 from abiggerhammer/hamster/admitted/atc-2135-impl-audit-61abc7df3708c00e7acb1875cb95376d5fae4855"
  },
  "files": 449,
  "grammar": {

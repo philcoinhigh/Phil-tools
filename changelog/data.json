@@ -1,30 +1,69 @@
 {
  "phil": {
-  "commit": "df43044246",
-  "date": "2026-12-25"
+  "commit": "5063804948",
+  "date": "2026-12-26"
  },
- "since": "2026-12-04",
+ "since": "2026-12-05",
  "days": [
   {
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "commits": 0,
-   "merges": 2,
+   "merges": 10,
    "streams": [],
    "programs": [],
    "programsRemoved": 0,
    "notes": [],
-   "proofsAdded": 2,
+   "proofsAdded": 15,
    "proofsChanged": 0,
    "modules": [],
    "grammar": [],
    "headlines": [
     {
-     "sha": "df43044246",
-     "subject": "Merged: atc / readable candidate summaries"
+     "sha": "5063804948",
+     "subject": "Merged: admitted / atc 2135 impl audit 61abc7df3708c00e7acb1875cb95376d5fae4855"
     },
     {
-     "sha": "c5b6edc157",
-     "subject": "Merged: rocq refinement / primitive generic kind production correspondence"
+     "sha": "a18c65eacf",
+     "subject": "Merged: ci / register p8 publisher"
+    },
+    {
+     "sha": "dae5c9b5a0",
+     "subject": "Merged: admitted / atc 2133 rocq refinement 043d180e0e636461f935d2756fdf19cf1462758d"
+    },
+    {
+     "sha": "1928ca260a",
+     "subject": "Merged: admitted / atc 2131 rocq refinement 55ac4d9f1c35ca3c6ac8f7ef45a8180c52d69342"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "commits": 0,
+   "merges": 10,
+   "streams": [],
+   "programs": [],
+   "programsRemoved": 0,
+   "notes": [],
+   "proofsAdded": 12,
+   "proofsChanged": 0,
+   "modules": [],
+   "grammar": [],
+   "headlines": [
+    {
+     "sha": "f3495a70ef",
+     "subject": "Merged: admitted / atc 2117 impl audit d9e36855722c7519553286701695a2cb036e97aa"
+    },
+    {
+     "sha": "0b038978d1",
+     "subject": "Merged: admitted / atc 2115 rocq refinement 2632e19c693135278f0ed4a4260638bf78f15352"
+    },
+    {
+     "sha": "c7c5be6b54",
+     "subject": "Merged: admitted / atc 2113 impl audit d4954978a6a3d9993f9c679a63fe851eb97ea63a"
+    },
+    {
+     "sha": "ae053affe4",
+     "subject": "Merged: admitted / atc 2111 rocq refinement b9f45ed594edd09de19ffa62fbdbd72d2a1a9a32"
     }
    ]
   },
@@ -468,6 +507,18 @@
   {
    "date": "2026-12-25",
    "commit": "df43044246",
+   "files": 449,
+   "grammar": "64/64",
+   "ranClean": 58,
+   "accepted": 70,
+   "caught": 176,
+   "rejected": 313,
+   "philcAccepts": 3,
+   "philcTried": 11
+  },
+  {
+   "date": "2026-12-26",
+   "commit": "5063804948",
    "files": 449,
    "grammar": "64/64",
    "ranClean": 58,
