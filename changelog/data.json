@@ -1,10 +1,41 @@
 {
  "phil": {
-  "commit": "5063804948",
-  "date": "2026-12-26"
+  "commit": "d822b62f20",
+  "date": "2026-12-27"
  },
- "since": "2026-12-05",
+ "since": "2026-12-06",
  "days": [
+  {
+   "date": "2026-12-27",
+   "commits": 0,
+   "merges": 9,
+   "streams": [],
+   "programs": [],
+   "programsRemoved": 0,
+   "notes": [],
+   "proofsAdded": 5,
+   "proofsChanged": 1,
+   "modules": [],
+   "grammar": [],
+   "headlines": [
+    {
+     "sha": "d822b62f20",
+     "subject": "Merged: ci / negative checks 01 int001"
+    },
+    {
+     "sha": "a933a6f15b",
+     "subject": "Merged: ci / proof grep pilot"
+    },
+    {
+     "sha": "90a9b06ff1",
+     "subject": "Merged: ci / rocq proof refusals"
+    },
+    {
+     "sha": "2879f5be85",
+     "subject": "Merged: ci / fsem guard label lookup"
+    }
+   ]
+  },
   {
    "date": "2026-12-26",
    "commits": 0,
@@ -519,6 +550,18 @@
   {
    "date": "2026-12-26",
    "commit": "5063804948",
+   "files": 449,
+   "grammar": "64/64",
+   "ranClean": 58,
+   "accepted": 70,
+   "caught": 176,
+   "rejected": 313,
+   "philcAccepts": 3,
+   "philcTried": 11
+  },
+  {
+   "date": "2026-12-27",
+   "commit": "d822b62f20",
    "files": 449,
    "grammar": "64/64",
    "ranClean": 58,
