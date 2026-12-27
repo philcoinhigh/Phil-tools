@@ -10,14 +10,6 @@
  },
  "short": [
   {
-   "day": "2026-11-22",
-   "lock": "781fjaiLXGRwbFb7dNv5nnuKH2mLUorpgcJmsAiMtL8U",
-   "locked": "3RuqT3BC9gL78MPtVK4jrp6gHUwZQAEucs3UYVxSsKefvWW4dd9nTKB1xkLeNNZ7mHPVmVtpYArJLjEz1QZnycHf",
-   "released": "2XQeDdCeou5bZBsakF5rapyLmqBckYNGF1vpQiSf3SDUEM45M9htWwie4t2fvkApcd4jRZxxYPLyvye3QLcSRCTo",
-   "lockUnits": 30390,
-   "releaseUnits": 15531
-  },
-  {
    "day": "2026-11-23",
    "lock": "7rcyYrgEv1V2ZjZzyMPHA21cvcvazzmFJJURF3dEXuRS",
    "locked": "26BbCLaeUnKHQZqHpa6Gf9HLy5VPRAGVkX3j5PkGGjfVh2HepeZAvYEyjAdd7hSb35XWemTseQ2o1pyRczAySofm",
@@ -246,6 +238,14 @@
    "lock": "Dy6FxxAWSvUp64AQuRxcmck93CaF2zeLU14kzNB4Q47V",
    "locked": "2StPF9m8qqZ3raM3UVSUCQyP2iw1wrAhmRMfeU5hKZf8YyZRpzrss1xnokfuWVxeUsJevHY97sLHjKj1eDgie6PU",
    "released": "3wvpFaXxxkMBFF1MAaUvhyZCuxdL9wgR9DBqsHEqJi2aoCCSM1gsw8spLemufZto4JDdrU9Bsb3YpBbCN7TdTDbS",
+   "lockUnits": 25890,
+   "releaseUnits": 15531
+  },
+  {
+   "day": "2026-12-27",
+   "lock": "9qMzUCvYaJeZmsMiMsWZLNeBKstBdriXNpyKTgdT8jHf",
+   "locked": "JP3FEj7HPbrtiz4hejTtFPSY4u2GCdQVm9qtRc5nxAxDaBXX1d44KQNNjerJGb4RhztZ8j3Jh41ezP4BXLqFuYi",
+   "released": "61c5nSE69jsXDg3Mm6Kg3kZg1yizgQuSKychvBU3nnFQHYd4biZUGNBWremVe6HXhHYNFUH21ZCAF8iL3FHsQEuv",
    "lockUnits": 25890,
    "releaseUnits": 15531
   }
