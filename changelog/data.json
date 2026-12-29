@@ -1,12 +1,12 @@
 {
  "phil": {
-  "commit": "8c95046ee7",
-  "date": "2026-12-28"
+  "commit": "cc08029094",
+  "date": "2026-12-29"
  },
- "since": "2026-12-07",
+ "since": "2026-12-08",
  "days": [
   {
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "commits": 0,
    "merges": 1,
    "streams": [],
@@ -18,6 +18,29 @@
    "modules": [],
    "grammar": [],
    "headlines": [
+    {
+     "sha": "cc08029094",
+     "subject": "Merged: admitted / atc 2164 impl audit f127e68337560c114181af7dd407f2ed1b71346d"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "commits": 0,
+   "merges": 2,
+   "streams": [],
+   "programs": [],
+   "programsRemoved": 0,
+   "notes": [],
+   "proofsAdded": 8,
+   "proofsChanged": 0,
+   "modules": [],
+   "grammar": [],
+   "headlines": [
+    {
+     "sha": "a2ea2ea44e",
+     "subject": "Merged: admitted / atc 2162 rocq refinement 51c606a9abc460cdef4e5b53e750270352c1e1c5"
+    },
     {
      "sha": "8c95046ee7",
      "subject": "Merged: admitted / atc 2160 impl audit 158de4ae01d583092a60170f4ea516f68bf45cc2"
@@ -242,18 +265,6 @@
   }
  ],
  "history": [
-  {
-   "date": "2026-11-12",
-   "commit": "6fb69ee6f5",
-   "files": 338,
-   "grammar": "64/64",
-   "ranClean": 45,
-   "accepted": 55,
-   "caught": 123,
-   "rejected": 219,
-   "philcAccepts": 3,
-   "philcTried": 11
-  },
   {
    "date": "2026-11-12",
    "commit": "7e31cfd867",
@@ -593,6 +604,18 @@
   {
    "date": "2026-12-28",
    "commit": "8c95046ee7",
+   "files": 449,
+   "grammar": "64/64",
+   "ranClean": 58,
+   "accepted": 70,
+   "caught": 176,
+   "rejected": 313,
+   "philcAccepts": 3,
+   "philcTried": 11
+  },
+  {
+   "date": "2026-12-29",
+   "commit": "cc08029094",
    "files": 449,
    "grammar": "64/64",
    "ranClean": 58,
