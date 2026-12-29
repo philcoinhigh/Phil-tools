@@ -7,11 +7,11 @@ Phil's module did not compile for Solana as it stands:
 fatal error: error in backend: Unsupported dynamic stack allocation
 PLEASE submit a bug report to https://github.com/llvm/llvm-project/issues/ and include the crash backtrace, preprocessed source, and associated run script.
 Stack dump:
-0.	Program arguments: /home/runner/.cache/solana/v1.57/platform-tools/llvm/bin/clang -O2 -target sbf -fPIC -Wno-override-module -c /tmp/tmp.RCipTs9F2S/phil.ll -o /tmp/tmp.RCipTs9F2S/phil.o
+0.	Program arguments: /home/runner/.cache/solana/v1.57/platform-tools/llvm/bin/clang -O2 -target sbf -fPIC -Wno-override-module -c /tmp/tmp.2Qe2OpYDot/phil.ll -o /tmp/tmp.2Qe2OpYDot/phil.o
 1.	Code generation
 moved 11 stack slots to the top of their functions
 stack slots moved to function tops: true
--rwxr-xr-x 1 runner runner 34192 Dec 28 17:00 burn/out/phil_burn.so
+-rwxr-xr-x 1 runner runner 34192 Dec 29 15:17 burn/out/phil_burn.so
 undefined symbols (these must all be Solana's own calls):
      0: 0000000000000000     0 NOTYPE  LOCAL  DEFAULT   UND 
      9: 0000000000000000     0 NOTYPE  GLOBAL DEFAULT   UND sol_log_
@@ -34,15 +34,15 @@ ok   the sender was paid the pot, less the network fee
 ok   the vault kept only its reserve and counted the burn 
 ok   the pot cannot be taken twice 
 {"ok":true,"openUnits":4508,"burnUnits":8417}
-devnet wallet QjySo3L33gPqJsBcEjx4pchjkmtN9DoMeyQrx1W5TnA holds 15.08549901 SOL
+devnet wallet QjySo3L33gPqJsBcEjx4pchjkmtN9DoMeyQrx1W5TnA holds 15.055513335 SOL
 program HnBrhasgMUQU9fUrQHsKnPdxSzLCHXvSzwEviYfn2ecq is deployed and unchanged
-demo: sent 0.01 SOL of stand-in fees, burned 1000000 coins, paid 0.01 SOL; burn 54
+demo: sent 0.01 SOL of stand-in fees, burned 1000000 coins, paid 0.01 SOL; burn 55
 --- higher.fun devnet: a coin whose creator is a burn vault ---
 higher.fun devnet proof: starting
 ok   Raydium's SDK is loaded
-ok   open the vault and fund its creator address: bvmYSkSV34n2svMRjcAbUMPcM7vQ5VVgvoMfP1HhxwrUXwaTvurfeBSStnj5vgrmNCKc9iwN2z3V76g6Dnns61T
-ok   launch the coin with the vault's address as creator: 3TwAoo91tdbGKyT6K6WX3vvLTyGkB46iikGbjpG3MCjmRwLcbEE7yiqajtt4iAyEp19jQAvHbBkd5NKfe1RXkUr9
-ok   LaunchLab records the vault's address as the coin's creator: G6Pftsk8CMzoXMCeLG2JwwnkMzwB1kZFhUFiENT9XSV
+ok   open the vault and fund its creator address: 2Argv8pvFSeBqXTTBUhufkWjMWGJbAM5MXn9YRjJkedQFtFiauj49oKoUSb8fC3Df9WuPp89caRb97w9Bb49vexw
+ok   launch the coin with the vault's address as creator: 2Z4WRTseXeGV57Rjqv7HGbdcG56nM45j5LBTaxQEBb6J55EQ9JE6xTTy47MA96JK2SGzcrGHB8fRvKUoGtShau1k
+ok   LaunchLab records the vault's address as the coin's creator: 83iYHtFugT7hY6jjuKm15ee2RnD95aAiRFMU37GZmJoU
 FAIL buy 0.15 SOL of the coin was refused: Simulation failed. 
 Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [1]
 Program log: CreateIdempotent
@@ -71,7 +71,7 @@ Program log: Instruction: BuyExactIn
 Program DRay6fNdQ5J82H7xV6uq2aV3mNrUZ1J4PgSKsWgptcm6 invoke [2]
 Program DRay6fNdQ5J82H7xV6uq2aV3mNrUZ1J4PgSKsWgptcm6 consumed 423 of 770051 compute units
 Program DRay6fNdQ5J82H7xV6uq2aV3mNrUZ1J4PgSKsWgptcm6 success
-Program data: vdt/007mYe5HtVl3fXyvKFv01ZDysESjPXmmJDQx9fCOlHLfjg6TdwB4xftR0QIA3nQOPunPAwDXrzD8BgAAAAAAAAAAAAAAAAAAAAAAAADMmWCMzgQAACDu2QgAAAAAgNHwCAAAAADMmWCMzgQAANi4BQAAAAAAsHELAAAAAADYuAUAAAAAAAAAAAAAAAAAAAAB
+Program data: vdt/007mYe6DiI+JbeI4HSyVWu0eInO/yQkYlsZFZuaHiEKrGiL9rgB4xftR0QIA3nQOPunPAwDXrzD8BgAAAAAAAAAAAAAAAAAAAAAAAADMmWCMzgQAACDu2QgAAAAAgNHwCAAAAADMmWCMzgQAANi4BQAAAAAAsHELAAAAAADYuAUAAAAAAAAAAAAAAAAAAAAB
 Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
 Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 112 of 767209 compute units
 Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
@@ -81,5 +81,5 @@ Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
 Program log: AnchorError thrown in programs/launchpad/src/instructions/buy_exact_in.rs:382. Error Code: InvalidInput. Error Number: 6002. Error Message: InvalidInput.
 Program DRay6fNdQ5J82H7xV6uq2aV3mNrUZ1J4PgSKsWgptcm6 consumed 31974 of 789288 compute units
 Program DRay6fNdQ5J82H7xV6uq2aV3mNrUZ1J4PgSKsWgptcm6 failed: custom program error: 0x1772
-https://github.com/philcoinhigh/Phil-tools/actions/runs/52342806057
+https://github.com/philcoinhigh/Phil-tools/actions/runs/52550565916
 nightly chain: asked for giveaway.yml
