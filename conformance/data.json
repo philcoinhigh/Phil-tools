@@ -1,8 +1,8 @@
 {
  "phil": {
-  "commit": "cc08029094",
-  "date": "2026-12-29",
-  "subject": "Merge pull request #2165 from abiggerhammer/hamster/admitted/atc-2164-impl-audit-f127e68337560c114181af7dd407f2ed1b71346d"
+  "commit": "edaa0e20a3",
+  "date": "2026-12-30",
+  "subject": "Merge pull request #2171 from abiggerhammer/hamster/admitted/atc-2170-rocq-refinement-bb5882248b4b6fd3f81a31568f284c98e7382f3a"
  },
  "files": 449,
  "grammar": {

@@ -1,10 +1,37 @@
 {
  "phil": {
-  "commit": "cc08029094",
-  "date": "2026-12-29"
+  "commit": "edaa0e20a3",
+  "date": "2026-12-30"
  },
- "since": "2026-12-08",
+ "since": "2026-12-09",
  "days": [
+  {
+   "date": "2026-12-30",
+   "commits": 0,
+   "merges": 3,
+   "streams": [],
+   "programs": [],
+   "programsRemoved": 0,
+   "notes": [],
+   "proofsAdded": 2,
+   "proofsChanged": 0,
+   "modules": [],
+   "grammar": [],
+   "headlines": [
+    {
+     "sha": "edaa0e20a3",
+     "subject": "Merged: admitted / atc 2170 rocq refinement bb5882248b4b6fd3f81a31568f284c98e7382f3a"
+    },
+    {
+     "sha": "a1a13eec2c",
+     "subject": "Merged: admitted / atc 2168 impl audit 35b2e97718e95b50053c05ed057ba7038bdb97f7"
+    },
+    {
+     "sha": "c88b24ee57",
+     "subject": "Merged: admitted / atc 2166 rocq refinement cdceff90ed65b358b791d7afeac6fd33acc51442"
+    }
+   ]
+  },
   {
    "date": "2026-12-29",
    "commits": 0,
@@ -238,45 +265,9 @@
      "subject": "Merged: phase 2 / s00 l0 e1 source"
     }
    ]
-  },
-  {
-   "date": "2026-12-08",
-   "commits": 0,
-   "merges": 1,
-   "streams": [],
-   "programs": [],
-   "programsRemoved": 0,
-   "notes": [
-    {
-     "path": "docs/phase-1/native-u32-closed-arithmetic-v1.md",
-     "title": "Closed U32 arithmetic in ordinary runnable main"
-    }
-   ],
-   "proofsAdded": 0,
-   "proofsChanged": 0,
-   "modules": [],
-   "grammar": [],
-   "headlines": [
-    {
-     "sha": "f68ce827ec",
-     "subject": "Merged: arith / n1 a closed u32 r2"
-    }
-   ]
   }
  ],
  "history": [
-  {
-   "date": "2026-11-12",
-   "commit": "7e31cfd867",
-   "files": 338,
-   "grammar": "64/64",
-   "ranClean": 45,
-   "accepted": 55,
-   "caught": 123,
-   "rejected": 219,
-   "philcAccepts": 3,
-   "philcTried": 11
-  },
   {
    "date": "2026-11-13",
    "commit": "e14d9e7106",
@@ -616,6 +607,18 @@
   {
    "date": "2026-12-29",
    "commit": "cc08029094",
+   "files": 449,
+   "grammar": "64/64",
+   "ranClean": 58,
+   "accepted": 70,
+   "caught": 176,
+   "rejected": 313,
+   "philcAccepts": 3,
+   "philcTried": 11
+  },
+  {
+   "date": "2026-12-30",
+   "commit": "edaa0e20a3",
    "files": 449,
    "grammar": "64/64",
    "ranClean": 58,
