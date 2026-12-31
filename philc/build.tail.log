@@ -3,7 +3,7 @@ Downloading the latest package lists from:
 - hackage.haskell.org
 - phil-ci-hackage-direct
 Package list of hackage.haskell.org is up to date.
-The index-state is set to 2026-12-30T11:22:23Z.
+The index-state is set to 2026-12-31T10:01:48Z.
 Resolving dependencies...
 Build profile: -w ghc-9.10.3.20261206 -O1
 In order, the following will be built (use -v for more details):
@@ -37,12 +37,12 @@ Starting     hashable-1.5.1.0 (lib)
 Building     hashable-1.5.1.0 (lib)
 Downloaded   case-insensitive-1.2.2.0
 Downloading  scientific-0.3.10.0
-Downloaded   scientific-0.3.10.0
-Downloading  megaparsec-9.8.3
 Starting     parser-combinators-1.4.0 (lib)
 Building     parser-combinators-1.4.0 (lib)
-Downloaded   megaparsec-9.8.3
+Downloaded   scientific-0.3.10.0
+Downloading  megaparsec-9.8.3
 Installing   cryptohash-sha256-0.11.102.1 (lib)
+Downloaded   megaparsec-9.8.3
 Completed    cryptohash-sha256-0.11.102.1 (lib)
 Installing   integer-logarithms-1.0.5 (lib)
 Completed    integer-logarithms-1.0.5 (lib)
