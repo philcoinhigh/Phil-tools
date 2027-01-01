@@ -488,5 +488,15 @@
   "units": 217,
   "signature": "5eqxCg41Z1cZ2X4kkzsJbaviBQYryPhZHezHoD4hQToRjm3LhR1hecSZzF1pSPurQicjZBTgfMAUccpzBCTLWRgK",
   "redeployed": false
+ },
+ {
+  "day": "2027-01-01",
+  "phil": "c58afed1f4",
+  "ok": true,
+  "local": true,
+  "returned": 42,
+  "units": 217,
+  "signature": "3nErcsCCTZxPPyunn6ymhFYjDrMrBMVF6MgxhbUuNeP5kM4a28DVsnhcYSzy6AsGt8gwWg6XVf8VqfqxMaam2AE7",
+  "redeployed": false
  }
 ]
