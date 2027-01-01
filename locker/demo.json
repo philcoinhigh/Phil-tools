@@ -10,14 +10,6 @@
  },
  "short": [
   {
-   "day": "2026-11-28",
-   "lock": "EPRDnTkSM81uCE753tpF47JnUyE4yg3XRSbWaXMzHNRL",
-   "locked": "5QuduHWSkx37H6ZzcXp64pcfcazdQedK1VWNVkY8yyNx6UYrcLrew1NAoKhx1MiuxXeWdbWMMmf77ABdLjHBjBBd",
-   "released": "3cMpedR7ZeTN2cm1YBPBSKtPafpwNP24oEQ5UHmj8Wt1Ljz89M24MY8MXWDCqy53NKd3MFVxRqqHLBtQwCJ1SXem",
-   "lockUnits": 28890,
-   "releaseUnits": 15531
-  },
-  {
    "day": "2026-11-29",
    "lock": "2Shg9ak9A98mNT1dKLJMzNW2JQZmbZz9vBoo6nq1hMYA",
    "locked": "5hDEC9MW4JtEVJudcDxtK48iRoHjkTcdvDJMmYmwFgNSfn2vvb3KtQsyJY3tCyLYmZPEGZwAiXqLQbhezqCWXaeW",
@@ -247,6 +239,14 @@
    "locked": "4V9Thp8sBRxpjGRxkMiMybiVT99ePrExBtMQ3QPhz777ybiMvN2Pzq3dLTmS1RskiZeh2hhaGX1QGZ2w7dsHsDZ5",
    "released": "XSdnmngskheq2qrinDNBHMTmWAhyS4mG5tBGuVqqHR3AxH86R78MVyR56WHq8uaihBWDw2x6napfCWKw1QTmdPU",
    "lockUnits": 27390,
+   "releaseUnits": 15531
+  },
+  {
+   "day": "2027-01-01",
+   "lock": "Hg81kTaCoraVN1V2Rxx6n2C9jpyDwiqeQpT3iZ58TEom",
+   "locked": "vSX5SDLJqfFrogbhoDg5X8L8dBeTzkjCPAZrTgm9KMGAMcqLWBd5QJX5pFbEQgDGg9Y7PHngvGLDoeo6FZ2S8gz",
+   "released": "2QChdbkuqNoXAQmrSXFPwXfCQp9vW8Ji5NPTfhN6H8XEkDmG6wyRWrQ1sVP1RfYkyRtYV272qL3r9j4H8U7QJDvy",
+   "lockUnits": 25890,
    "releaseUnits": 15531
   }
  ]
