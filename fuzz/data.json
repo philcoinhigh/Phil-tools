@@ -3,24 +3,24 @@
   "commit": "c58afed1f4",
   "date": "2026-12-30"
  },
- "seed": 20270101,
+ "seed": 20270102,
  "seconds": 120,
  "tried": {
-  "scalar": 1515,
-  "mutated": 1010,
+  "scalar": 1788,
+  "mutated": 1192,
   "stress": 47,
-  "total": 2572
+  "total": 3027
  },
- "accepted": 1144,
- "refused": 1305,
- "refusalKinds": 26,
- "compared": 1515,
- "simCompared": 1065,
+ "accepted": 1361,
+ "refused": 1498,
+ "refusalKinds": 27,
+ "compared": 1788,
+ "simCompared": 1298,
  "findings": {
   "crash": 1,
-  "hang": 1,
+  "hang": 0,
   "disagreement": 0,
   "inconsistent": 0,
-  "slow": 1
+  "slow": 2
  }
 }

@@ -3,7 +3,7 @@
   "commit": "c58afed1f4",
   "date": "2026-12-30"
  },
- "since": "2026-12-11",
+ "since": "2026-12-12",
  "days": [
   {
    "date": "2026-12-30",
@@ -241,32 +241,6 @@
     {
      "sha": "0256839522",
      "subject": "Merged: infra / amr r9 production bridge"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-11",
-   "commits": 0,
-   "merges": 1,
-   "streams": [],
-   "programs": [],
-   "programsRemoved": 0,
-   "notes": [
-    {
-     "path": "docs/phase-2/bytes8-source-admission.md",
-     "title": "PH2-S00-L0-E1 Bytes[8] source admission"
-    }
-   ],
-   "proofsAdded": 0,
-   "proofsChanged": 0,
-   "modules": [
-    "Phil.Experimental.Bytes8.Source"
-   ],
-   "grammar": [],
-   "headlines": [
-    {
-     "sha": "85aab1a376",
-     "subject": "Merged: phase 2 / s00 l0 e1 source"
     }
    ]
   }
